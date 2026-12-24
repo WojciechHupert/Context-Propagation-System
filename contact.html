@@ -49,7 +49,7 @@
 
     <link rel="stylesheet" href="src/style.css">
   </head>
-  <body>
+  <body class="cps-current-page">
     <div class="grid-overlay"></div>
 
     <div class="main-container">
@@ -98,51 +98,11 @@
         </section>
       </main>
 
-      <footer class="site-footer">
-        <div class="footer-shell">
-          <div class="footer-top">
-            <div class="footer-brand">
-              <div class="footer-logo">CPS</div>
-              <p class="footer-statement">Simulation engine for AI characters and agents. Individual perspectives, shared worlds and inspectable continuity.</p>
-
-            </div>
-            <div class="footer-columns">
-              <div class="footer-group">
-                <span class="footer-label">Explore</span>
-                <nav class="footer-nav" aria-label="Footer explore">
-                  <a href="./" class="footer-link">Home</a>
-                  <a href="how-does-it-work.html" class="footer-link">How It Works</a>
-                  <a href="use-cases.html" class="footer-link">Use Cases</a>
-                  <a href="blog.html" class="footer-link">Journal</a>
-                  <a href="contact.html" class="footer-link">Contact</a>
-                </nav>
-              </div>
-              <div class="footer-group">
-                <span class="footer-label">Project surfaces</span>
-                <nav class="footer-nav" aria-label="Footer project surfaces">
-                  <a href="index.html#studio" class="footer-link">CPS Studio</a>
-                  <a href="onepager.html" class="footer-link">One-pager</a>
-                  <a href="whitepaper.html" class="footer-link">Whitepaper</a>
-                  <a href="blog.html" class="footer-link">Development Journal</a>
-                  <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
-                  <a href="cookie-policy.html" class="footer-link">Cookie Policy</a>
-                  <button type="button" class="footer-link footer-cookie-button" data-cookie-preferences>Cookie Preferences</button>
-                </nav>
-              </div>
-              <div class="footer-group">
-                <span class="footer-label">Contact</span>
-                <div class="footer-contact-list">
-                  <a href="mailto:whupert@gmail.com" class="footer-link">whupert@gmail.com</a>
-                  <a href="https://www.linkedin.com/in/wojciechhupert/" class="footer-link" target="_blank" rel="noreferrer">LinkedIn</a>
-                  <a href="https://shapeseeds.com" class="footer-link" target="_blank" rel="noreferrer">Shape Seeds</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="footer-bottom">
-            <div class="footer-bottom-copy">&copy; 2026 Context Propagation System. Created by Wojciech Hupert.</div>
-            <div class="footer-bottom-note">Independent simulation engine in development.</div>
-          </div>
+      <footer class="site-footer cps-home-footer">
+        <div class="cps-home-footer-inner">
+          <div class="cps-home-footer-brand"><div class="footer-logo">CPS</div><p>Created by Wojciech Hupert at <a href="https://shapeseeds.com/">Shape Seeds</a>.</p></div>
+          <nav aria-label="Footer"><a href="how-does-it-work.html">How it works</a><a href="use-cases.html">Applications</a><a href="blog.html">Journal</a><a href="onepager.html">One-pager</a><a href="whitepaper.html">Technical paper</a><a href="contact.html">Contact</a></nav>
+          <div class="cps-footer-legal"><span>© 2026 Context Propagation System</span><a href="privacy-policy.html">Privacy Policy</a><a href="cookie-policy.html">Cookie Policy</a><button type="button" data-cookie-preferences>Cookie Preferences</button></div>
         </div>
       </footer>
     </div>

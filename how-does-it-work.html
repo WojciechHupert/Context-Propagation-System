@@ -350,7 +350,7 @@
       }
     </style>
   </head>
-  <body>
+  <body class="cps-current-page">
     <div class="grid-overlay"></div>
 
     <div class="main-container">
@@ -376,34 +376,22 @@
 
       <main>
         <section class="use-cases-hero how-work-hero">
-          <div class="soundwave-container" aria-hidden="true">
-            <div class="soundwave"></div>
-            <div class="soundwave"></div>
-            <div class="soundwave"></div>
-          </div>
           <div class="use-cases-hero-inner how-work-hero-inner">
-            <h1 class="animate-slide-up" style="animation-delay: 0.1s;">From experience to consequence.</h1>
+            <h1 class="animate-slide-up" style="animation-delay: 0.1s;">How CPS works.</h1>
             <div class="how-work-hero-copy animate-slide-up" style="animation-delay: 0.2s;">
-              <p>CPS connects the world, each character’s available knowledge, the decisions they make and the events that actually occur.</p>
-              <p>CPS is built for artificial characters that continue to exist in time. Their conversations, actions, relationships, commitments and memories become part of an evolving world rather than disappearing when an interaction ends.</p>
+              <p>When a character says “I’ll go”, the sentence is not evidence that they moved. CPS separates what happens, what a character learns, the choice they make and the actual outcome.</p>
+              <p>Characters can receive different information about the same event, accept or decline requests, and carry the experience into later encounters.</p>
             </div>
-          </div>
-        </section>
-
-        <section class="homepage-text-section">
-          <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>Language does not automatically become reality.</h2></div>
-            <div class="homepage-section-body"><p>If a character says “I'll go”, the sentence is not evidence that they moved. CPS separates what happens in the world, what a character learns, the choice they make and the outcome that actually follows.</p><p>Characters can receive different information about the same event. They can accept a request, decline it, defer it or carry on with their day. Their next encounter depends on their own context.</p></div>
           </div>
         </section>
 
         <section class="homepage-text-section dark-section process-explanation">
           <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>A world with its own authority.</h2></div>
+            <div class="homepage-section-header"><h2>From an event to a consequence.</h2></div>
             <ol class="process-steps">
               <li><span>01</span><div><h3>World event</h3><p>Time, location, activity or a change in the environment provides the situation.</p></div></li>
               <li><span>02</span><div><h3>Individual knowledge</h3><p>Experience, relationships, accessible evidence and received reports shape each character's perspective.</p></div></li>
-              <li><span>03</span><div><h3>Decision</h3><p>Choose among lawful options. Language models can advise and express what a character decides.</p></div></li>
+              <li><span>03</span><div><h3>Decision</h3><p>Choose among available actions. Language models help interpret the situation and express a decision.</p></div></li>
               <li><span>04</span><div><h3>Execution and outcome</h3><p>The responsible component validates execution. Accepted consequences become part of the recorded history.</p></div></li>
             </ol>
             <p class="process-return">Future context draws on that history. Not every event causes a decision; not every decision succeeds.</p>
@@ -412,7 +400,7 @@
 
         <section id="architecture" class="homepage-text-section">
           <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>Each part of the engine has a purpose.</h2></div>
+            <div class="homepage-section-header"><h2>Engine architecture.</h2></div>
             <div class="homepage-section-body"><p>CPS keeps the language provider separate from the authorities that govern the world. The current CPS4 build is organized around these responsibilities:</p></div>
             <dl class="architecture-list">
               <div><dt>World</dt><dd>Time, places, movement, occupation and environmental events.</dd></div>
@@ -428,7 +416,7 @@
 
         <section id="studio-proof" class="homepage-text-section studio-section">
           <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>See what the simulation recorded.</h2></div>
+            <div class="homepage-section-header"><h2>CPS Studio.</h2></div>
             <div class="homepage-section-body"><p>The Studio workspace exposes the district map, character histories, dialogue, agenda and event timeline. Inspect a saved run to distinguish what residents intended from what occurred.</p></div>
             <figure class="technical-evidence"><a href="screenshots/cps4-events-dec2026.webp" target="_blank" rel="noopener"><img src="screenshots/cps4-events-dec2026.webp" width="1600" height="943" alt="CPS4 Studio Events view with resident timelines, plans, activities and recorded outcomes" loading="lazy"></a><figcaption class="media-caption">CPS Studio Events view, saved development simulation, 23 December 2026. Activities, intentions and missed outcomes remain visible.</figcaption></figure>
             <div class="run-evidence"><p class="run-evidence-label">One recorded development run · 23 December 2026</p><div class="run-stats"><div><strong>1 hour</strong><span>simulated time</span></div><div><strong>7</strong><span>residents who spoke</span></div><div><strong>31</strong><span>spoken encounters</span></div></div><p>All seven residents participated in conversation during this run. The event histories make their activities and commitments visible. This is one development test, not a performance benchmark or a guarantee of narrative quality.</p></div><div class="homepage-section-body"><p>Current work focuses on more coherent longer simulations, reliable information sharing and richer connections between the simulated and physical game world.</p></div>
@@ -437,51 +425,11 @@
         </section>
       </main>
 
-      <footer class="site-footer">
-        <div class="footer-shell">
-          <div class="footer-top">
-            <div class="footer-brand">
-              <div class="footer-logo">CPS</div>
-              <p class="footer-statement">Simulation engine for AI characters and agents. Individual perspectives, shared worlds and inspectable continuity.</p>
-
-            </div>
-            <div class="footer-columns">
-              <div class="footer-group">
-                <span class="footer-label">Explore</span>
-                <nav class="footer-nav" aria-label="Footer explore">
-                  <a href="./" class="footer-link">Home</a>
-                  <a href="how-does-it-work.html" class="footer-link">How It Works</a>
-                  <a href="use-cases.html" class="footer-link">Use Cases</a>
-                  <a href="blog.html" class="footer-link">Journal</a>
-                  <a href="contact.html" class="footer-link">Contact</a>
-                </nav>
-              </div>
-              <div class="footer-group">
-                <span class="footer-label">Project surfaces</span>
-                <nav class="footer-nav" aria-label="Footer project surfaces">
-                  <a href="index.html#studio" class="footer-link">CPS Studio</a>
-                  <a href="onepager.html" class="footer-link">One-pager</a>
-                  <a href="whitepaper.html" class="footer-link">Whitepaper</a>
-                  <a href="blog.html" class="footer-link">Development Journal</a>
-                  <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
-                  <a href="cookie-policy.html" class="footer-link">Cookie Policy</a>
-                  <button type="button" class="footer-link footer-cookie-button" data-cookie-preferences>Cookie Preferences</button>
-                </nav>
-              </div>
-              <div class="footer-group">
-                <span class="footer-label">Contact</span>
-                <div class="footer-contact-list">
-                  <a href="mailto:whupert@gmail.com" class="footer-link">whupert@gmail.com</a>
-                  <a href="https://www.linkedin.com/in/wojciechhupert/" class="footer-link" target="_blank" rel="noreferrer">LinkedIn</a>
-                  <a href="https://shapeseeds.com" class="footer-link" target="_blank" rel="noreferrer">Shape Seeds</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="footer-bottom">
-            <div class="footer-bottom-copy">&copy; 2026 Context Propagation System. Created by Wojciech Hupert.</div>
-            <div class="footer-bottom-note">Independent simulation engine in development.</div>
-          </div>
+      <footer class="site-footer cps-home-footer">
+        <div class="cps-home-footer-inner">
+          <div class="cps-home-footer-brand"><div class="footer-logo">CPS</div><p>Created by Wojciech Hupert at <a href="https://shapeseeds.com/">Shape Seeds</a>.</p></div>
+          <nav aria-label="Footer"><a href="how-does-it-work.html">How it works</a><a href="use-cases.html">Applications</a><a href="blog.html">Journal</a><a href="onepager.html">One-pager</a><a href="whitepaper.html">Technical paper</a><a href="contact.html">Contact</a></nav>
+          <div class="cps-footer-legal"><span>© 2026 Context Propagation System</span><a href="privacy-policy.html">Privacy Policy</a><a href="cookie-policy.html">Cookie Policy</a><button type="button" data-cookie-preferences>Cookie Preferences</button></div>
         </div>
       </footer>
     </div>

@@ -9,7 +9,7 @@
     <script type="module" src="src/privacy.js"></script>
 
     <title>CPS | Project One-Pager</title>
-    <meta name="description" content="A concise one-page summary of CPS: what it is, why it matters, how it works, where it can be used, and how CPS Studio and Lelit Distrikt fit together." />
+    <meta name="description" content="A concise CPS4 product overview: individual perspectives, shared worlds, world rules, inspectable continuity and the Lelit Distrikt case study." />
     <meta name="author" content="Wojciech Hupert" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <link rel="canonical" href="https://contextpropagationsystem.com/onepager.html" />
@@ -21,14 +21,14 @@
     <meta property="og:site_name" content="CPS" />
     <meta property="og:url" content="https://contextpropagationsystem.com/onepager.html" />
     <meta property="og:title" content="CPS | Project One-Pager" />
-    <meta property="og:description" content="A concise one-page summary of CPS: what it is, why it matters, how it works, where it can be used, and how CPS Studio and Lelit Distrikt fit together." />
+    <meta property="og:description" content="A concise CPS4 product overview: individual perspectives, shared worlds, world rules, inspectable continuity and the Lelit Distrikt case study." />
     <meta property="og:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta property="og:image:alt" content="Context Propagation System: Social memory infrastructure for artificial worlds." />
 
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://contextpropagationsystem.com/onepager.html" />
     <meta property="twitter:title" content="CPS | Project One-Pager" />
-    <meta property="twitter:description" content="A concise one-page summary of CPS: what it is, why it matters, how it works, where it can be used, and how CPS Studio and Lelit Distrikt fit together." />
+    <meta property="twitter:description" content="A concise CPS4 product overview: individual perspectives, shared worlds, world rules, inspectable continuity and the Lelit Distrikt case study." />
     <meta property="twitter:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta name="twitter:image:alt" content="Context Propagation System: Social memory infrastructure for artificial worlds." />
 
@@ -37,7 +37,7 @@
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": "CPS | Project One-Pager",
-        "description": "A concise one-page summary of CPS: what it is, why it matters, how it works, where it can be used, and how CPS Studio and Lelit Distrikt fit together.",
+        "description": "A concise CPS4 product overview: individual perspectives, shared worlds, world rules, inspectable continuity and the Lelit Distrikt case study.",
         "url": "https://contextpropagationsystem.com/onepager.html",
         "isPartOf": {
           "@type": "WebSite",
@@ -50,7 +50,7 @@
     <link rel="stylesheet" href="src/style.css">
     <style>
       .onepager-page {
-        padding: 56px 40px 96px;
+        padding: 114px 40px 72px;
       }
 
       .onepager-shell {
@@ -396,6 +396,7 @@
       @media print {
         .grid-overlay,
         .site-footer,
+        .site-header,
         .mobile-menu-toggle {
           display: none !important;
         }
@@ -419,184 +420,79 @@
           opacity: 0.08;
         }
       }
+
+      .onepager-shell > section {padding:0;border-bottom:0;}
+      .onepager-section .onepager-mini-kicker { margin-bottom: 12px; }
+      .onepager-capabilities { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:22px; }
+      .onepager-capabilities h3 { font-size:1.15rem; margin-bottom:8px; }
+      .onepager-capabilities p { font-size:.95rem; line-height:1.5; }
+      .onepager-screenshot img { width:100%; height:auto; }
+      .onepager-screenshot figcaption { margin-top:10px; font-size:.78rem; color:#55554f; }
+      .onepager-grid .onepager-section { padding:24px; }
+      .onepager-grid .onepager-section h2 { font-size:clamp(1.6rem,2.7vw,2.2rem); }
+      .onepager-closing p a:not(.onepager-whitepaper-cta), .onepager-section p a { color:var(--accent-color); text-decoration:underline; }
+      .onepager-closing .onepager-whitepaper-cta { margin-right:12px; }
+      @media(max-width:768px) { .onepager-capabilities {grid-template-columns:1fr; gap:20px;} }
+      @media print {
+        @page { size:A4; margin:9mm; }
+        .site-header,.cookie-banner,.hero-graph-bg {display:none!important}
+        .main-container {width:100%;max-width:none;box-shadow:none;border:0}
+        .onepager-shell,.onepager-grid {gap:8px}
+        .onepager-hero {grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:8px}
+        .span-7{grid-column:span 7}.span-5{grid-column:span 5}
+        .onepager-panel { break-inside:avoid; }
+        .onepager-hero-copy,.onepager-hero-facts,.onepager-grid .onepager-section,.onepager-closing {padding:12px}
+        .onepager-hero h1{font-size:30px}
+        .onepager-panel p,.onepager-stat span,.onepager-section p,.onepager-closing p {font-size:10px;line-height:1.4;margin-top:8px}
+        .onepager-stat{padding:10px 0}
+        .onepager-stat strong{font-size:14px}
+        .onepager-capabilities{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+        .onepager-capabilities h3{font-size:13px}
+        .onepager-grid .onepager-section h2,.onepager-closing h2{font-size:18px}
+        .onepager-whitepaper-cta {padding:6px 10px;font-size:10px}
+      }
     </style>
   </head>
   <body>
     <div class="grid-overlay"></div>
 
     <div class="main-container">
+      <header class="site-header"><div class="header-inner"><div class="logo"><a href="./">CPS</a></div><nav class="site-nav"><a href="./" class="nav-link">Home</a><a href="how-does-it-work.html" class="nav-link">How It Works</a><a href="use-cases.html" class="nav-link">Use Cases</a><a href="blog.html" class="nav-link">Journal</a><a href="contact.html" class="nav-link">Contact</a></nav><div class="header-actions"><button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button></div></div></header>
       <main class="onepager-page">
         <div class="onepager-shell">
           <section class="onepager-hero">
             <article class="onepager-panel onepager-hero-copy">
-              <p class="onepager-kicker">Project Summary</p>
-              <h1>CPS at a glance</h1>
-              <p>
-                CPS is a simulation engine for AI characters and agents. It governs what each character can know and do, tracks how information moves through a shared world, and records events that shape what happens next.
-              </p>
-              <p class="onepager-highlight">
-                Designed for narrative experiences in which characters have their own perspectives, routines and continuity. Independently developed for potential licensing.
-              </p>
-              <a class="onepager-whitepaper-cta" href="whitepaper.html">
-                Read the August 2026 CPS whitepaper <span aria-hidden="true">→</span>
-              </a>
+              <p class="onepager-kicker">Product overview / December 2026</p>
+              <h1>CPS at a glance.</h1>
+              <p>CPS is a simulation engine for AI characters and agents. It governs what each character can know and do, tracks how information moves through a shared world, and records the events that shape what happens next.</p>
+              <p class="onepager-highlight">Build narrative experiences in which characters have their own perspectives, routines and continuity.</p>
             </article>
-
             <aside class="onepager-panel onepager-hero-facts">
-              <div class="onepager-stat">
-                <p class="onepager-stat-label">Core Idea</p>
-                <strong>Information becomes part of a social environment.</strong>
-                <span>What matters is not only what was said, but who knows it, how it travelled, how it changed, and what it causes later.</span>
-              </div>
-              <div class="onepager-stat">
-                <p class="onepager-stat-label">Current Surfaces</p>
-                <strong>CPS Studio + Lelit Distrikt</strong>
-                <span>CPS Studio is the operator and inspection workspace. Lelit Distrikt is the first narrative game in Unreal Engine developed around CPS.</span>
-              </div>
-              <div class="onepager-stat">
-                <p class="onepager-stat-label">Current Position</p>
-                <strong>Working engine in active development.</strong>
-                <span>The project emphasizes bounded scenarios, traceability, local inspectability, and honest claims over premature scale claims.</span>
-              </div>
+              <div class="onepager-stat"><p class="onepager-stat-label">Engine</p><strong>CPS4</strong><span>Independent working simulation in active development.</span></div>
+              <div class="onepager-stat"><p class="onepager-stat-label">Workspace</p><strong>CPS Studio</strong><span>Operate the simulation and inspect recorded events and character histories.</span></div>
+              <div class="onepager-stat"><p class="onepager-stat-label">First case study</p><strong>Lelit Distrikt</strong><span>Free-form narrative game with an existing Unreal Engine integration.</span></div>
             </aside>
           </section>
-
           <section class="onepager-grid">
-            <article class="onepager-panel onepager-section span-5">
-              <p class="onepager-mini-kicker">Why It Exists</p>
-              <h2>The problem CPS focuses on</h2>
-              <p>
-                Most AI interactions still behave like isolated exchanges. They produce an answer, then the broader social consequence either disappears or remains opaque. CPS focuses on the continuity layer that appears once systems begin to retain state over time and across agents.
-              </p>
-              <ul class="onepager-list">
-                <li>How does information persist after the originating conversation?</li>
-                <li>Who is allowed to know something, and under what constraints?</li>
-                <li>How does recall change as information passes through trust, bias, fear, privacy, and rumor?</li>
-                <li>How can a creator inspect why a later reaction happened?</li>
-              </ul>
-              <div class="onepager-quote">
-                CPS treats continuity as design material: memory has source, ownership, confidence, privacy boundaries, lineage, and effect.
-              </div>
+            <article class="onepager-panel onepager-section span-12">
+              <p class="onepager-mini-kicker">Core capabilities</p>
+              <div class="onepager-capabilities"><div><h3>Individual perspectives</h3><p>Personal knowledge, context and attributed information.</p></div><div><h3>World rules</h3><p>Available choices, validated actions and independent world state.</p></div><div><h3>Inspectable continuity</h3><p>Recorded events, intentions and outcomes across time.</p></div></div>
             </article>
-
             <article class="onepager-panel onepager-section span-7">
-              <p class="onepager-mini-kicker">How It Works</p>
-              <h2>Four-layer operating model</h2>
-              <div class="onepager-flow">
-                <div class="onepager-flow-step">
-                  <strong>01</strong>
-                  <div>
-                    <h3>Interaction layer</h3>
-                    <p>Conversations, events, and observations enter through a world, a tool, or another interface.</p>
-                  </div>
-                </div>
-                <div class="onepager-flow-step">
-                  <strong>02</strong>
-                  <div>
-                    <h3>Continuity layer</h3>
-                    <p>CPS turns moments into structured memory with source, ownership, confidence, emotional weight, privacy, and history.</p>
-                  </div>
-                </div>
-                <div class="onepager-flow-step">
-                  <strong>03</strong>
-                  <div>
-                    <h3>Propagation layer</h3>
-                    <p>Information can move through social links instead of global broadcast logic, with containment rules, duplication control, and mutation over time.</p>
-                  </div>
-                </div>
-                <div class="onepager-flow-step">
-                  <strong>04</strong>
-                  <div>
-                    <h3>Observability layer</h3>
-                    <p>CPS Studio exposes memory lineage, propagation depth, recall state, and system behavior so continuity does not become a black box.</p>
-                  </div>
-                </div>
-              </div>
+              <figure class="onepager-screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="Actual CPS4 Studio Story progression view showing the map, conversations and recorded commitment" width="1600" height="943" loading="lazy"><figcaption>Saved CPS4 Studio simulation, 23 December 2026. Not Unreal gameplay.</figcaption></figure>
             </article>
-
-            <article class="onepager-panel onepager-section span-6">
-              <p class="onepager-mini-kicker">What Makes It Distinct</p>
-              <h2>Three operating pillars</h2>
-              <div class="onepager-cards">
-                <div class="onepager-card">
-                  <h3>Durable memory records</h3>
-                  <p>Dialogue is distilled into lasting records for facts, identities, preferences, and narrative state.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Controlled propagation</h3>
-                  <p>Memories move through relationship-shaped routes, not flat omniscient sharing, and can be inspected for mutation and containment.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Authenticity guardrails</h3>
-                  <p>Characters remain constrained by authored identity, expertise, and situation rather than defaulting to assistant-like behavior.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Structured authority</h3>
-                  <p>Language models interpret and reformulate, but CPS owns the underlying social-memory state and continuity rules.</p>
-                </div>
-              </div>
-            </article>
-
-            <article class="onepager-panel onepager-section span-6">
-              <p class="onepager-mini-kicker">Project Shape</p>
-              <h2>What CPS is and is not</h2>
-              <ul class="onepager-compact-list">
-                <li>It is a continuity and propagation layer for authored artificial environments.</li>
-                <li>It is not primarily a game mechanic, even though it can live inside game-like worlds.</li>
-                <li>It is not a claim to full-society simulation at the current stage.</li>
-                <li>It is not dependent on a single model provider or model family.</li>
-                <li>It is being built as an inspectable instrument for bounded proofs, not as an opaque memory feature.</li>
-              </ul>
-              <figure class="onepager-media">
-                <img src="public/screenshots/overview.png" alt="CPS Studio overview showing project observability views." loading="lazy" decoding="async">
-                <figcaption>Earlier CPS Studio overview / historical screenshot</figcaption>
-              </figure>
-            </article>
-
-            <article class="onepager-panel onepager-section span-7">
-              <p class="onepager-mini-kicker">Use Cases</p>
-              <h2>Where the system can matter</h2>
-              <p>
-                The site frames CPS as a reusable layer rather than a single fixed story world. The strongest current use case is a bounded authored environment where a small number of agents can demonstrate continuity clearly, but the same logic can support wider applications.
-              </p>
-              <div class="onepager-cards">
-                <div class="onepager-card">
-                  <h3>Interactive worlds</h3>
-                  <p>Characters can remember, misremember, protect, or circulate information in ways that shape later scenes.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Research prototypes</h3>
-                  <p>Bounded systems can be used to inspect rumor flow, trust dynamics, privacy, recall quality, and information drift.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Cultural installations</h3>
-                  <p>Visitors can enter staged social environments where their interactions affect what the world later remembers and reveals.</p>
-                </div>
-                <div class="onepager-card">
-                  <h3>Human-agent studies</h3>
-                  <p>Future embodied AI contexts will require accountable social memory, not only task execution and dialogue fluency.</p>
-                </div>
-              </div>
-            </article>
-
             <article class="onepager-panel onepager-section span-5">
-              <p class="onepager-mini-kicker">Current Endpoint</p>
-              <h2>Lelit Distrikt and CPS Studio</h2>
-              <p>
-                Lelit Distrikt is the first visual endpoint built around CPS. It gives the system a bounded district where the afterlife of conversation becomes emotionally legible. CPS Studio is the complementary control and inspection surface used to observe what memories exist, how they spread, and whether the system behaved as intended.
-              </p>
-              <figure class="onepager-media">
-                <img src="public/screenshots/memories.png" alt="CPS Studio memories view showing archived narrative memory records." loading="lazy" decoding="async">
-                <figcaption>Earlier memories view / historical screenshot</figcaption>
-              </figure>
+              <p class="onepager-mini-kicker">The approach</p>
+              <h2>History shapes the next encounter.</h2>
+              <p>Language models help interpret situations and express dialogue. The simulation owns the rules, what happens in the world and what each character can know about it.</p>
+              <p>Designed for narrative game studios, multi-character AI experiences and experimental simulations. The current implementation is being refined for stability and richer interaction.</p>
+              <p><a href="https://wojciechhupert.github.io/LelitDistrikt_Website/">Explore Lelit Distrikt</a> · <a href="how-does-it-work.html">How CPS works</a></p>
             </article>
-
             <article class="onepager-panel onepager-closing span-12">
-              <p class="onepager-mini-kicker">Current Direction</p>
-              <h2>Designing artificial worlds where information has consequences</h2>
-              <p>
-                The project direction is deliberately narrow and strategic: create bounded, observable systems where social memory can be introduced, constrained, traced, and understood. That makes CPS useful for creators, researchers, and institutions interested in continuity, inspectability, memory boundaries, and the social behavior of information inside artificial groups.
-              </p>
+              <p class="onepager-mini-kicker">Evaluation and licensing</p>
+              <h2>Discuss your project.</h2>
+              <p>Wojciech Hupert · Shape Seeds · <a href="mailto:whupert@gmail.com">whupert@gmail.com</a> · <a href="https://contextpropagationsystem.com/">contextpropagationsystem.com</a></p>
+              <p><a href="contact.html" class="onepager-whitepaper-cta">Discuss an evaluation <span aria-hidden="true">→</span></a> <a href="whitepaper.html">Technical paper archive (August 2026)</a></p>
             </article>
           </section>
         </div>
@@ -607,9 +503,7 @@
           <div class="footer-top">
             <div class="footer-brand">
               <div class="footer-logo">CPS</div>
-              <p class="footer-statement">
-                Social-memory infrastructure for artificial worlds. CPS makes propagation, containment, lineage, and consequence inspectable across bounded artificial communities.
-              </p>
+              <p class="footer-statement">Simulation engine for AI characters and agents. Individual perspectives, shared worlds and inspectable continuity.</p>
               <div class="footer-cta-row" aria-label="Primary footer links">
                 <a href="how-does-it-work.html" class="footer-link footer-link-pill">How It Works</a>
                 <a href="use-cases.html" class="footer-link footer-link-pill">Use Cases</a>
@@ -651,12 +545,13 @@
           </div>
           <div class="footer-bottom">
             <div class="footer-bottom-copy">&copy; 2026 Context Propagation System. Created by Wojciech Hupert.</div>
-            <div class="footer-bottom-note">Exploratory prototype, not a production platform.</div>
+            <div class="footer-bottom-note">Independent simulation engine in development.</div>
           </div>
         </div>
       </footer>
 
     </div>
+    <script type="module" src="src/navigation.js"></script>
   </body>
 </html>
 

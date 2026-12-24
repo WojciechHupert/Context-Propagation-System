@@ -7,8 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script type="module" src="src/privacy.js"></script>
 
-    <title>CPS Whitepaper | Causal Continuity Infrastructure</title>
-    <meta name="description" content="The CPS technical whitepaper: a working architecture for persistent, inspectable artificial worlds where evidence becomes actor-local meaning, action, and later consequence." />
+    <title>CPS | Technical paper archive · August 2026</title>
+    <meta name="description" content="Archived August 2026 technical whitepaper on the earlier CPS Core v2 architecture. The original paper is preserved alongside the current CPS4 overview." />
     <meta name="author" content="Wojciech Hupert" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <link rel="canonical" href="https://contextpropagationsystem.com/whitepaper.html" />
@@ -20,8 +20,8 @@
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="CPS" />
     <meta property="og:url" content="https://contextpropagationsystem.com/whitepaper.html" />
-    <meta property="og:title" content="CPS Whitepaper | Causal Continuity Infrastructure" />
-    <meta property="og:description" content="A technical and product account of CPS as a working bounded system for persistent, inspectable artificial worlds." />
+    <meta property="og:title" content="CPS | Technical paper archive · August 2026" />
+    <meta property="og:description" content="Archived August 2026 technical whitepaper on the earlier CPS Core v2 architecture. The original paper is preserved alongside the current CPS4 overview." />
     <meta property="og:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta property="og:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
     <meta property="article:author" content="Wojciech Hupert" />
@@ -29,8 +29,8 @@
 
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://contextpropagationsystem.com/whitepaper.html" />
-    <meta property="twitter:title" content="CPS Whitepaper | Causal Continuity Infrastructure" />
-    <meta property="twitter:description" content="A working architecture for worlds where evidence becomes actor-local meaning, action, and later consequence." />
+    <meta property="twitter:title" content="CPS | Technical paper archive · August 2026" />
+    <meta property="twitter:description" content="Archived August 2026 technical whitepaper on the earlier CPS Core v2 architecture. The original paper is preserved alongside the current CPS4 overview." />
     <meta property="twitter:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta name="twitter:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
 
@@ -370,41 +370,50 @@
           grid-template-columns: 1fr;
         }
       }
+     .whitepaper-page { padding-top:114px; }
+     .whitepaper-shell > section {padding:0;border-bottom:0;}
+     .whitepaper-hero-copy,.whitepaper-download,.whitepaper-section {min-width:0;}
+     .whitepaper-shell {grid-template-columns:minmax(0,1fr);}
+     @media(max-width:980px){.whitepaper-hero{grid-template-columns:minmax(0,1fr);min-height:0}}
+     @media(max-width:640px){.whitepaper-title{font-size:clamp(1.75rem,8vw,3rem);overflow-wrap:anywhere;}.whitepaper-download h2{font-size:clamp(1.5rem,6.6vw,2.4rem);overflow-wrap:anywhere}.whitepaper-button{max-width:100%;overflow-wrap:anywhere}.whitepaper-section h2{overflow-wrap:anywhere}}
+    @media(max-width:768px){.whitepaper-page{padding-top:96px}}
+    @media print{.site-header,.cookie-banner{display:none!important}.whitepaper-page{padding:0}}
     </style>
   </head>
   <body>
     <div class="grid-overlay"></div>
 
     <div class="main-container">
+      <header class="site-header"><div class="header-inner"><div class="logo"><a href="./">CPS</a></div><nav class="site-nav"><a href="./" class="nav-link">Home</a><a href="how-does-it-work.html" class="nav-link">How It Works</a><a href="use-cases.html" class="nav-link">Use Cases</a><a href="blog.html" class="nav-link">Journal</a><a href="contact.html" class="nav-link">Contact</a></nav><div class="header-actions"><button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button></div></div></header>
       <main class="whitepaper-page">
         <div class="whitepaper-shell">
           <section class="whitepaper-panel whitepaper-hero">
             <div class="whitepaper-hero-copy">
               <div>
-                <p class="whitepaper-kicker">Technical Whitepaper / August 2026 (CPS Core v2)</p>
+                <p class="whitepaper-kicker">Technical paper archive / August 2026</p>
                 <h1 class="whitepaper-title">Context<br>Propagation<br>System</h1>
                 <p class="whitepaper-subtitle">Causal continuity infrastructure for artificial worlds.</p>
               </div>
-              <p class="whitepaper-meta">Wojciech Hupert<br>Version 1.0 / August 2026<br>12 pages / PDF</p>
+              <p class="whitepaper-meta">Wojciech Hupert<br>Version 1.0 / CPS Core v2<br>August 2026 · 12 pages / PDF</p>
             </div>
 
             <aside class="whitepaper-download">
               <div>
                 <p class="whitepaper-kicker">Publication</p>
-                <h2>Read the complete whitepaper</h2>
+                <h2>Read the original whitepaper</h2>
                 <p>This published August 2026 paper describes the earlier CPS Core v2 architecture, from evidence and actor-local meaning through arbitration, canonical consequence, recovery and observability. CPS4 is the subsequent implementation in active development.</p>
               </div>
               <div class="whitepaper-actions">
                 <a class="whitepaper-button" href="CPS_Whitepaper_2026.pdf" target="_blank" rel="noopener">Open PDF <span aria-hidden="true">↗</span></a>
                 <a class="whitepaper-button secondary" href="CPS_Whitepaper_2026.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
-                <a class="whitepaper-button secondary" href="onepager.html">Read the one-page summary <span aria-hidden="true">→</span></a>
+                <a class="whitepaper-button secondary" href="how-does-it-work.html">Current CPS4 overview <span aria-hidden="true">→</span></a>
               </div>
             </aside>
           </section>
 
           <section class="whitepaper-grid">
             <article class="whitepaper-panel whitepaper-section full">
-              <p class="whitepaper-section-label">Abstract</p>
+              <p class="whitepaper-section-label">Original paper / abstract</p>
               <h2>A world should not have to invent its past every time a model runs.</h2>
               <p>The Context Propagation System is an operational framework for persistent, inspectable artificial worlds in which information has social and causal consequences. It connects shared World state, actor-local Memory and interpretation, social interaction, action arbitration, external model providers, and human-facing observability through one durable causal loop.</p>
               <p>CPS treats language models as bounded realization and interpretation providers, not as authorities over world truth. Objective location belongs to World. Subjective memory and meaning belong to Anima. Interaction legitimacy belongs to Forum. Work selection belongs to Scheduler. Observatory explains the result without mutating it.</p>
@@ -469,7 +478,7 @@
           <div class="footer-top">
             <div class="footer-brand">
               <div class="footer-logo">CPS</div>
-              <p class="footer-statement">Infrastructure for persistent context and consequence. CPS preserves state, provenance, decisions and outcomes across time so later behavior can remain connected to what actually happened.</p>
+              <p class="footer-statement">Simulation engine for AI characters and agents. Individual perspectives, shared worlds and inspectable continuity.</p>
               <div class="footer-cta-row" aria-label="Primary footer links">
                 <a href="how-does-it-work.html" class="footer-link footer-link-pill">How It Works</a>
                 <a href="use-cases.html" class="footer-link footer-link-pill">Use Cases</a>
@@ -510,7 +519,7 @@
           </div>
           <div class="footer-bottom">
             <div class="footer-bottom-copy">&copy; 2026 Context Propagation System. Created by Wojciech Hupert.</div>
-            <div class="footer-bottom-note">Exploratory working prototype, not a production platform.</div>
+            <div class="footer-bottom-note">Independent simulation engine in development.</div>
           </div>
         </div>
       </footer>

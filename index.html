@@ -55,76 +55,72 @@
         </div>
       </header>
 
-      <main>
-        <section class="hero product-hero">
-          <div id="force-graph-mount" class="hero-graph-bg"></div>
-          <div class="hero-content">
-            <h1 class="hero-title animate-slide-up">The world exists beyond the conversation.</h1>
-            <p class="hero-description animate-slide-up">CPS is a simulation engine for AI characters and agents. It governs what each character can know and do, tracks how information moves through a shared world, and records the events that shape what happens next.</p>
-            <p class="hero-subtitle animate-slide-up">Build narrative experiences in which characters have their own perspectives, routines and continuity.</p>
-            <div class="cta-container"><a class="cta-button" href="#studio">See CPS Studio <span aria-hidden="true">↓</span></a><a class="cta-button secondary" href="contact.html">Discuss an evaluation <span aria-hidden="true">→</span></a></div>
-          </div>
-        </section>
-
-        <section id="experience" class="lelit-interstitial" aria-labelledby="perspective-title">
-          <div class="lelit-panorama">
-            <img src="screenshots/lelit-neighbourhood.webp" alt="Original Unreal Engine render looking through the streets of Lelit Distrikt" width="1451" height="866" loading="lazy" decoding="async">
-            <div class="lelit-panorama-content">
-              <div class="lelit-panorama-brand">Lelit<br><em>Distrikt</em></div>
-              <p>A free-form narrative game in Unreal Engine.<br>The first world built with CPS.</p>
-              <a class="lelit-panorama-link" href="https://wojciechhupert.github.io/LelitDistrikt_Website/">Explore Lelit Distrikt <span aria-hidden="true">→</span></a>
+      <main class="cps-home-clean">
+        <section class="cps-opening">
+          <div class="cps-opening-inner">
+            <div class="cps-opening-copy">
+              <h1>The world exists beyond the conversation.</h1>
+              <p>CPS is a simulation engine for AI characters and agents. Each has their own knowledge, routines and decisions in a shared world. Events, what characters learn and what they do are recorded independently of the conversation.</p>
+              <div class="cps-opening-actions">
+                <a class="cta-button" href="contact.html">Request a demonstration <span aria-hidden="true">→</span></a>
+                <a class="cps-plain-link" href="how-does-it-work.html">How CPS works <span aria-hidden="true">→</span></a>
+              </div>
             </div>
-          </div>
-          <div class="lelit-perspective-content">
-            <h2 id="perspective-title">One event. Two perspectives.</h2>
-            <p class="lelit-scenario-intro">Imagine a notice is posted in the square. One resident reads it; another hears about it later in the café.</p>
-            <div class="lelit-perspective-pair">
-              <div><h3>The witness</h3><p>Knows what was written and where it appeared.</p></div>
-              <div><h3>The listener</h3><p>Knows only what the neighbour told them.</p></div>
-            </div>
-            <p class="lelit-scenario-intro">CPS keeps the event separate from what each person knows, allowing their later choices to reflect their own experiences. An existing Unreal Engine connection brings the simulation into the game.</p>
-            <p class="media-caption">Illustrative scenario, not recorded gameplay. Original Unreal Engine development render.</p>
-          </div>
-        </section>
-
-        <section class="homepage-text-section cards-section core-capabilities">
-          <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>What makes a world continue?</h2></div>
-            <div class="detail-card-grid core-capability-grid">
-              <article class="detail-card"><h3>Individual perspectives</h3><p>Characters have their own memories, experiences and accessible knowledge. Reports keep their sources, rather than becoming shared truth.</p></article>
-              <article class="detail-card"><h3>A world with rules</h3><p>Language models help interpret situations and express intentions. Simulation rules govern which actions are available and which outcomes are accepted.</p></article>
-              <article class="detail-card"><h3>Continuity you can inspect</h3><p>Follow recorded events, decisions and separate character histories in CPS Studio. Distinguish what someone intended from what actually happened.</p></article>
-            </div>
-            <a class="text-action" href="how-does-it-work.html">Explore how CPS works <span aria-hidden="true">→</span></a>
-          </div>
-        </section>
-
-        <section id="studio" class="homepage-text-section studio-section">
-          <div class="homepage-text-column">
-            <div class="homepage-section-header"><h2>See behind the behaviour.</h2></div>
-            <div class="homepage-section-body"><p>CPS Studio is the operator workspace for the simulation. Inspect recorded events, character perspectives, plans and conversations, and follow the context behind an interaction.</p></div>
-            <figure class="studio-evidence">
-              <a href="screenshots/cps4-story-dec2026.webp" class="cps-interface-slide studio-evidence-image" data-full="screenshots/cps4-story-dec2026.webp" aria-label="Enlarge CPS4 Studio saved-run screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="CPS4 Studio Story progression showing the district map, two conversations and a recorded commitment" width="1600" height="943" loading="lazy" decoding="async"></a>
-              <figcaption class="media-caption">CPS Studio, saved development simulation, 23 December 2026. A conversation and an agreed commitment alongside the district map. Select to enlarge.</figcaption>
+            <figure id="studio" class="cps-opening-studio">
+              <a href="screenshots/cps4-story-dec2026.webp" class="cps-interface-slide" data-full="screenshots/cps4-story-dec2026.webp" aria-label="Enlarge CPS Studio screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="CPS Studio: district map, conversation and a recorded commitment" width="1600" height="943" decoding="async" fetchpriority="high"></a>
+              <figcaption><strong>CPS Studio</strong><span>Development simulation, 23 December 2026 · Select to enlarge</span></figcaption>
             </figure>
-            <a class="text-action" href="how-does-it-work.html#studio-proof">Explore the Studio evidence <span aria-hidden="true">→</span></a>
           </div>
         </section>
 
-        <section class="homepage-text-section evaluation-section"><div class="homepage-text-column"><div class="homepage-section-header"><h2>Discuss your project.</h2></div><div class="homepage-section-body"><p>CPS is an independent working product in development. I welcome discussions with game studios, creators of multi-character AI experiences and researchers interested in evaluating the engine or exploring licensing.</p><div class="cta-container"><a href="contact.html" class="cta-button">Discuss an evaluation <span aria-hidden="true">→</span></a><a href="whitepaper.html" class="cta-button secondary">Technical paper archive (August 2026) <span aria-hidden="true">→</span></a></div><a class="text-action" href="onepager.html">Read the one-page overview <span aria-hidden="true">→</span></a><a class="text-action" href="use-cases.html">Explore potential applications <span aria-hidden="true">→</span></a></div></div></section>
+        <section class="cps-essentials">
+          <div class="cps-content">
+            <h2>Characters with their own lives.</h2>
+            <div class="cps-essentials-list">
+              <p><strong>Individual knowledge.</strong> Characters see and hear different things. What one knows need not be shared by others.</p>
+              <p><strong>Rules and consequences.</strong> Language models help characters interpret and express. The simulation governs actions and what actually happens.</p>
+              <p><strong>Continuity.</strong> Personal histories and accepted events carry forward. CPS Studio lets you inspect those records.</p>
+            </div>
+            <a class="cps-plain-link" href="how-does-it-work.html#studio-proof">Explore the simulation and Studio evidence <span aria-hidden="true">→</span></a>
+          </div>
+        </section>
 
-        <section id="faq" class="homepage-text-section homepage-faq-section"><div class="homepage-text-column"><div class="homepage-section-header"><h2>Questions about CPS.</h2></div><div class="faq-accordion" data-accordion>
-          <article class="faq-item"><button class="faq-trigger" id="faq-trigger-1" type="button" aria-expanded="false" aria-controls="faq-panel-1"><span class="faq-question">How is CPS different from a chatbot with memory?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-panel" id="faq-panel-1" aria-hidden="true" inert><div class="faq-answer"><p>CPS maintains the world and each character’s accessible knowledge outside the language model. A conversation may influence later decisions, but words alone cannot make something happen.</p></div></div></article>
-          <article class="faq-item"><button class="faq-trigger" id="faq-trigger-2" type="button" aria-expanded="false" aria-controls="faq-panel-2"><span class="faq-question">Can CPS be used outside Unreal Engine?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-panel" id="faq-panel-2" aria-hidden="true" inert><div class="faq-answer"><p>CPS runs independently of the rendered world. Lelit has an existing Unreal integration; the scope of any other integration can be explored in an evaluation.</p></div></div></article>
-          <article class="faq-item"><button class="faq-trigger" id="faq-trigger-3" type="button" aria-expanded="false" aria-controls="faq-panel-3"><span class="faq-question">Can CPS use local language models?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-panel" id="faq-panel-3" aria-hidden="true" inert><div class="faq-answer"><p>The engine supports local and hosted language providers. Hardware, operating costs and privacy depend on the configuration.</p></div></div></article>
-          <article class="faq-item"><button class="faq-trigger" id="faq-trigger-4" type="button" aria-expanded="false" aria-controls="faq-panel-4"><span class="faq-question">Can I try or license CPS?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-panel" id="faq-panel-4" aria-hidden="true" inert><div class="faq-answer"><p>CPS is a working product in active development. I welcome a discussion about your intended experience, a scoped evaluation and potential licensing. There is no public general-release package yet.</p></div></div></article>
-        </div></div></section>
+        <section id="experience" class="cps-lelit-feature">
+          <div class="cps-lelit-visual">
+            <img src="screenshots/lelit-neighbourhood.webp" alt="Original Unreal Engine development render of Lelit Distrikt" width="1451" height="866" loading="lazy" decoding="async">
+            <div class="cps-lelit-overlay"><div class="cps-lelit-logo">Lelit<br><em>Distrikt</em></div><p>A narrative game in Unreal Engine.<br>The first world built with CPS.</p><a class="cps-plain-link" href="https://wojciechhupert.github.io/LelitDistrikt_Website/">Visit Lelit Distrikt <span aria-hidden="true">→</span></a></div>
+          </div>
+          <div class="cps-lelit-story cps-content">
+            <h2>One event, different perspectives.</h2>
+            <p>Imagine a notice is posted in the square. One resident reads it; another hears about it at the café. Both may act differently, depending on what they know.</p>
+            <p>CPS keeps these perspectives separate. Lelit explores how that difference can become part of a story.</p>
+            <small>Illustrative scenario · original Unreal Engine development render</small>
+          </div>
+        </section>
+
+        <section id="faq" class="cps-invitation">
+          <div class="cps-content">
+            <h2>What would you like to simulate?</h2>
+            <p>CPS is an independent product in active development, intended for licensing to game studios and creators of multi-character experiences. Discuss your project, a demonstration or a focused evaluation.</p>
+            <a class="cta-button" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
+            <div class="cps-resource-links">
+              <a href="use-cases.html">Applications <span aria-hidden="true">→</span></a>
+              <a href="onepager.html">Product overview <span aria-hidden="true">→</span></a>
+              <a href="whitepaper.html">Technical paper archive <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </section>
 
         <div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Studio image viewer"><button type="button" class="close-modal" aria-label="Close image viewer">&times;</button><img class="modal-content" id="lightbox-img" alt=""><div id="caption"></div></div>
       </main>
 
-      <footer class="site-footer"><div class="footer-shell"><div class="footer-top"><div class="footer-brand"><div class="footer-logo">CPS</div><p class="footer-statement">Simulation engine for AI characters and agents. Individual perspectives, shared worlds and inspectable continuity.</p></div><div class="footer-columns"><div class="footer-group"><span class="footer-label">Explore</span><nav class="footer-nav" aria-label="Footer explore"><a href="./" class="footer-link">Home</a><a href="how-does-it-work.html" class="footer-link">How It Works</a><a href="use-cases.html" class="footer-link">Use Cases</a><a href="blog.html" class="footer-link">Journal</a><a href="contact.html" class="footer-link">Contact</a></nav></div><div class="footer-group"><span class="footer-label">Project surfaces</span><nav class="footer-nav" aria-label="Footer project surfaces"><a href="index.html#studio" class="footer-link">CPS Studio</a><a href="onepager.html" class="footer-link">One-pager</a>
-                  <a href="whitepaper.html" class="footer-link">Whitepaper</a><a href="privacy-policy.html" class="footer-link">Privacy Policy</a><a href="cookie-policy.html" class="footer-link">Cookie Policy</a><button type="button" class="footer-link footer-cookie-button" data-cookie-preferences>Cookie Preferences</button></nav></div><div class="footer-group"><span class="footer-label">Contact</span><div class="footer-contact-list"><a href="mailto:whupert@gmail.com" class="footer-link">whupert@gmail.com</a><a href="https://www.linkedin.com/in/wojciechhupert/" class="footer-link" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://shapeseeds.com" class="footer-link" target="_blank" rel="noreferrer">Shape Seeds</a></div></div></div></div><div class="footer-bottom"><div class="footer-bottom-copy">&copy; 2026 Context Propagation System. Created by Wojciech Hupert.</div><div class="footer-bottom-note">Independent simulation engine in development.</div></div></div></footer>
+      <footer class="site-footer cps-home-footer">
+        <div class="cps-home-footer-inner">
+          <div class="cps-home-footer-brand"><div class="footer-logo">CPS</div><p>Created by Wojciech Hupert at <a href="https://shapeseeds.com/">Shape Seeds</a>.</p></div>
+          <nav aria-label="Footer"><a href="how-does-it-work.html">How it works</a><a href="use-cases.html">Applications</a><a href="blog.html">Journal</a><a href="onepager.html">One-pager</a><a href="whitepaper.html">Technical paper</a><a href="contact.html">Contact</a></nav>
+          <div class="cps-footer-legal"><span>© 2026 Context Propagation System</span><a href="privacy-policy.html">Privacy Policy</a><a href="cookie-policy.html">Cookie Policy</a><button type="button" data-cookie-preferences>Cookie Preferences</button></div>
+        </div>
+      </footer>
     </div>
     <script type="module" src="src/navigation.js"></script><script type="module" src="src/main.js"></script>
   </body>

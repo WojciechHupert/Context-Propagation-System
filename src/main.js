@@ -1,7 +1,4 @@
 import './style.css'
-import React from 'react';
-import { createRoot } from 'react-dom/client';
-import GraphApp from './GraphApp';
 
 const STUDIO_FULL_IMAGES = {
   'src/assets/studio/system-settings.png': new URL('./assets/studio/system-settings.png', import.meta.url).href,
@@ -14,8 +11,10 @@ const STUDIO_FULL_IMAGES = {
 // Mount React force graph into the hero
 const graphMount = document.getElementById('force-graph-mount');
 if (graphMount) {
-  const root = createRoot(graphMount);
-  root.render(React.createElement(GraphApp));
+  Promise.all([import('react'), import('react-dom/client'), import('./GraphApp')]).then(([React, { createRoot }, { default: GraphApp }]) => {
+    const root = createRoot(graphMount);
+    root.render(React.createElement(GraphApp));
+  }).catch(error => console.warn('Graph preview unavailable', error));
 }
 
 /**

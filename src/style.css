@@ -5020,3 +5020,74 @@ code {
   .run-stats { gap:10px; }
   .run-stats span { font-size:.78rem; }
 }
+
+/* Product landing page: one editorial flow, actual product first. */
+body:has(.cps-home-clean) .grid-overlay { display:none; }
+.cps-home-clean { background:#f4f3ef; color:#1e1e1b; }
+.cps-home-clean section { padding:0; border:0; }
+.cps-home-clean h1,.cps-home-clean h2 { text-transform:none; letter-spacing:-.035em; font-weight:650; line-height:1.04; }
+.cps-opening { background:#141414; color:#f6f5f0; }
+.cps-opening-inner { width:100%; max-width:1200px; margin:0 auto; padding:76px 40px; display:grid; grid-template-columns:minmax(0,.92fr) minmax(0,1.15fr); gap:48px; align-items:center; }
+.cps-opening-copy h1 { font-size:clamp(2.6rem,4.6vw,4.6rem); color:#f6f5f0; margin:0 0 25px; max-width:13ch; }
+.cps-opening-copy > p { color:#dedcd6; font-size:1.15rem; line-height:1.65; margin:0 0 26px; max-width:46ch; }
+.cps-opening-actions { display:flex; flex-wrap:wrap; align-items:center; gap:20px; }
+.cps-home-clean .cta-button { font-family:var(--font-sans); text-transform:none; letter-spacing:0; font-size:.97rem; font-weight:650; padding:15px 20px; min-height:48px; text-decoration:none; }
+.cps-plain-link { color:inherit; font-size:.98rem; line-height:1.4; font-weight:650; text-decoration:none; display:inline-flex; gap:9px; align-items:center; border-bottom:1px solid currentColor; padding-bottom:3px; }
+.cps-opening-studio { margin:0; min-width:0; scroll-margin-top:90px; }
+.cps-opening-studio .cps-interface-slide { width:100%; height:auto; aspect-ratio:auto; min-height:0; display:block; padding:0; overflow:hidden; border-radius:5px; background:#0f0f0f; border:1px solid #484743; }
+.cps-opening-studio img { width:100%; height:auto; object-fit:contain; display:block; }
+.cps-opening-studio .cps-interface-slide:hover,.cps-opening-studio .cps-interface-slide:hover img { transform:none; }
+.cps-opening-studio figcaption { display:flex; flex-direction:column; gap:5px; color:#bbb9b0; font-size:.81rem; line-height:1.45; margin-top:12px; }
+.cps-opening-studio figcaption strong { color:#f1eee8; font-size:.94rem; font-weight:600; }
+.cps-content { max-width:1120px; margin:0 auto; padding:54px 40px; }
+.cps-home-clean h2 { font-size:clamp(1.95rem,3.8vw,3.2rem); margin:0 0 22px; color:inherit; max-width:22ch; }
+.cps-essentials-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:30px; margin:0 0 20px; }
+.cps-essentials-list p { font-size:1rem; line-height:1.6; color:#44443f; margin:0; }
+.cps-essentials-list strong { display:block; font-size:1.08rem; color:#1e1e1b; margin:0 0 5px; }
+.cps-essentials .cps-plain-link,.cps-invitation .cps-resource-links a { color:#7b2721; }
+.cps-lelit-feature { background:#242019; color:#f0ebe1; scroll-margin-top:80px; }
+.cps-lelit-visual { isolation:isolate; display:flex; align-items:flex-end; position:relative; min-height:clamp(340px,42vw,520px); overflow:hidden; }
+.cps-lelit-visual > img { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; object-position:50% 50%; }
+.cps-lelit-visual::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(8,7,6,.83),rgba(8,7,6,.25) 55%,rgba(8,7,6,.02)),linear-gradient(0deg,rgba(8,7,6,.62),transparent 80%); }
+.cps-lelit-overlay { max-width:1120px; width:100%; margin:0 auto; padding:45px 40px; }
+.cps-lelit-logo { font:400 clamp(4rem,8vw,7.5rem)/.82 "Cormorant Garamond",Georgia,serif; letter-spacing:-.025em; color:#f4ebd9; margin-bottom:18px; }
+.cps-lelit-logo em { color:#deccae; }
+.cps-lelit-overlay p { color:#f4ebe0; font-size:1rem; line-height:1.5; margin:0 0 15px; }
+.cps-lelit-story { display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr); gap:12px 36px; align-items:start; padding-top:40px; padding-bottom:40px; }
+.cps-lelit-story h2 { grid-row:1/4; margin:0; }
+.cps-lelit-story p { color:#e4ddd1; font-size:1.05rem; line-height:1.6; margin:0; }
+.cps-lelit-story small { color:#bdb2a4; font-size:.78rem; line-height:1.55; }
+.cps-invitation p { color:#44443f; max-width:70ch; font-size:1.05rem; line-height:1.6; margin:0 0 24px; }
+.cps-resource-links { display:flex; flex-wrap:wrap; gap:18px 24px; margin-top:24px; }
+.cps-resource-links a { text-decoration:none; border-bottom:1px solid currentColor; font-size:.95rem; padding-bottom:3px; font-weight:600; }
+@media(max-width:850px) {
+  .cps-opening-inner { grid-template-columns:1fr; gap:28px; padding:42px 24px 32px; }
+  .cps-opening-copy h1 { font-size:clamp(2.1rem,7.8vw,3.4rem); max-width:17ch; margin-bottom:17px; }
+  .cps-opening-copy > p { font-size:1.03rem; line-height:1.55; margin-bottom:20px; }
+  .cps-opening-actions { gap:16px; }
+  .cps-content { padding:32px 24px; }
+  .cps-home-clean h2 { font-size:clamp(1.8rem,6.6vw,2.4rem); margin-bottom:17px; }
+  .cps-essentials-list { grid-template-columns:1fr; gap:12px; margin-bottom:18px; }
+  .cps-essentials-list strong { display:inline; font-size:1rem; margin-right:4px; }
+  .cps-lelit-visual { min-height:330px; }
+  .cps-lelit-overlay { padding:32px 24px; }
+  .cps-lelit-story { display:flex; flex-direction:column; gap:12px; }
+  .cps-lelit-story h2 { margin:0; }
+  .cps-resource-links { gap:12px 20px; }
+}
+body:has(.cps-home-clean) .site-header { background:#171717 !important; backdrop-filter:none !important; }
+.cps-opening-copy h1 { font-size:clamp(2.5rem,4vw,3.8rem); max-width:18ch; text-wrap:balance; }
+.cps-home-footer { padding:30px 40px; background:#e9e7e1; }
+.cps-home-footer-inner { max-width:1120px; margin:auto; }
+.cps-home-footer-brand { display:flex; align-items:center; gap:20px; margin-bottom:18px; }
+.cps-home-footer-brand .footer-logo { font-size:2rem; }
+.cps-home-footer-brand p { color:#55554d; font-size:.88rem; line-height:1.55; }
+.cps-home-footer-inner nav,.cps-footer-legal { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
+.cps-home-footer-inner nav a { color:#25251f; text-decoration:none; font-weight:550; font-size:.9rem; }
+.cps-footer-legal { margin-top:20px; border-top:1px solid #c9c6bd; padding-top:14px; font-size:.79rem; color:#55554d; line-height:1.5; }
+.cps-footer-legal a,.cps-footer-legal button { color:inherit; font:inherit; text-decoration:underline; background:none; border:none; padding:0; cursor:pointer; }
+@media(max-width:850px) {
+  .cps-opening-copy h1 { font-size:clamp(2.1rem,7.8vw,3.4rem); max-width:17ch; }
+  .cps-home-footer { padding:24px; }
+  .cps-home-footer-brand { gap:14px; }
+}

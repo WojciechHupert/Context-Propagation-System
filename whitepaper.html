@@ -96,7 +96,7 @@
       .whitepaper-hero {
         display: grid;
         grid-template-columns: minmax(0, 1.35fr) minmax(310px, 0.65fr);
-        min-height: 620px;
+        min-height: 340px;
       }
 
       .whitepaper-hero-copy,
@@ -378,7 +378,7 @@
      @media(max-width:640px){.whitepaper-title{font-size:clamp(1.75rem,8vw,3rem);overflow-wrap:anywhere;}.whitepaper-download h2{font-size:clamp(1.5rem,6.6vw,2.4rem);overflow-wrap:anywhere}.whitepaper-button{max-width:100%;overflow-wrap:anywhere}.whitepaper-section h2{overflow-wrap:anywhere}}
     @media(max-width:768px){.whitepaper-page{padding-top:96px}}
     @media print{.site-header,.cookie-banner{display:none!important}.whitepaper-page{padding:0}}
-    .paper-content{padding:clamp(22px,6vw,72px);max-width:100%;margin-top:24px;color:#262625;line-height:1.65;overflow-wrap:break-word}.paper-content h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.03em;margin:2.1rem 0 .8rem}.paper-content h2:first-child{margin-top:0}.paper-content h3{font-size:1.22rem;margin:1.6rem 0 .7rem}.paper-content p,.paper-content ul{max-width:78ch;margin:0 0 1em}.paper-content ul{padding-left:1.3em}.paper-content a{color:inherit;text-decoration:underline}.paper-content table{border-collapse:collapse;width:100%;margin:1em 0;table-layout:auto;font-size:.88rem}.paper-content th,.paper-content td{border-bottom:1px solid #d5d5d1;padding:.55rem .5rem;vertical-align:top;text-align:left}.paper-content th{background:#e8e8e5;font-weight:600}.paper-content pre{white-space:pre-wrap;background:#e8e8e5;padding:1rem;font:500 .82rem/1.5 "IBM Plex Mono",monospace}.paper-content figure{margin:1.5rem 0}.paper-content img{width:100%;height:auto;display:block;border:1px solid #d1d1cd}.paper-content figcaption{font-size:.8rem;color:#555;margin-top:.5rem} @media(max-width:600px){.paper-content{padding:18px}.paper-content table{font-size:.72rem}.paper-content th,.paper-content td{padding:.32rem;overflow-wrap:anywhere}} @media print{.site-footer,.whitepaper-download{display:none!important}.whitepaper-hero{display:block}.paper-content{padding:0;box-shadow:none;border:0}.paper-content h2,.paper-content h3{break-after:avoid}.paper-content tr,.paper-content figure{break-inside:avoid}}</style>
+    .whitepaper-hero{min-height:340px}.whitepaper-meta{margin-top:24px}.whitepaper-shell{gap:20px}.whitepaper-download::after{display:none}.paper-content{min-width:0;padding:clamp(22px,6vw,72px);max-width:100%;margin-top:0;color:#262625;line-height:1.65;overflow-wrap:break-word}.paper-content h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.03em;margin:2.1rem 0 .8rem}.paper-content h2:first-child{margin-top:0}.paper-content h3{font-size:1.22rem;margin:1.6rem 0 .7rem}.paper-content p,.paper-content ul{max-width:78ch;margin:0 0 1em}.paper-content ul{padding-left:1.3em}.paper-content a{color:inherit;text-decoration:underline}.paper-content table{border-collapse:collapse;width:100%;margin:1em 0;table-layout:auto;font-size:.88rem}.paper-content th,.paper-content td{border-bottom:1px solid #d5d5d1;padding:.55rem .5rem;vertical-align:top;text-align:left}.paper-content th{background:#e8e8e5;font-weight:600}.paper-content pre{white-space:pre-wrap;background:#e8e8e5;padding:1rem;font:500 .82rem/1.5 "IBM Plex Mono",monospace}#evaluation{scroll-margin-top:94px}.cobra-evidence-table th:first-child,.cobra-evidence-table td:first-child{width:80px;white-space:nowrap;font-variant-numeric:tabular-nums}.paper-content figure{margin:1.5rem 0}.paper-content img{width:100%;height:auto;display:block;border:1px solid #d1d1cd}.paper-content figcaption{font-size:.8rem;color:#555;margin-top:.5rem} @media(max-width:600px){.whitepaper-hero{min-height:0}.whitepaper-page{padding-left:12px;padding-right:12px}.whitepaper-hero-copy,.whitepaper-download{padding:18px}.paper-content{padding:18px}.paper-content table{font-size:.72rem}.paper-content th,.paper-content td{padding:.32rem;overflow-wrap:anywhere}} @media print{.site-footer,.whitepaper-download{display:none!important}.whitepaper-hero{display:block}.paper-content{padding:0;box-shadow:none;border:0}.paper-content h2,.paper-content h3{break-after:avoid}.paper-content tr,.paper-content figure{break-inside:avoid}}</style>
   </head>
   <body class="cps-current-page">
     <div class="grid-overlay"></div>
@@ -482,10 +482,10 @@ New world state and actor-specific evidence
 <p>The evaluation follows an event through perception, attributed delivery, local context, decisions, execution and recorded consequence. A fluent conversation alone is not evidence of coherent long-duration behaviour.</p>
 <h3>The missing cobra: information changes as it travels</h3>
 <p>In a standalone, 15-minute development diagnostic on 20 December, the player told Auggie that a cobra was missing. The player later reported finding it and asked Auggie to notify the people he had told. The subsequent conversations were recorded as part of the simulation, not scripted dialogue.</p>
-<table>
+<table class="cobra-evidence-table">
 <thead>
 <tr>
-<th>Simulated time</th>
+<th>Time</th>
 <th>Recorded event</th>
 </tr>
 </thead>

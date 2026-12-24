@@ -4920,3 +4920,39 @@ code {
 @media (max-width: 768px) { .hero-content { padding: 0; } .hero-content h1 { font-size: clamp(2.15rem, 8.8vw, 3.75rem); overflow-wrap: normal; } .detail-card-grid, .capability-grid { grid-template-columns: 1fr; } .continuity-flow { display: grid; grid-template-columns: 1fr; } .continuity-flow .diagram-arrow { text-align: center; transform: rotate(90deg); } .continuity-flow li:not(.diagram-arrow) { min-height: 70px; } .homepage-text-section--statement { padding-top: 92px; padding-bottom: 92px; } }
 @media (prefers-reduced-motion: reduce) { .continuity-flow *, .continuity-branches *, .detail-card, .cta-button { animation: none !important; transition: none !important; } }
 
+
+/* Product homepage: a single illustrative event, three foundations, one evidence surface. */
+.product-hero .hero-content h1 { max-width: 17ch; font-size: clamp(3rem, 6vw, 5.2rem); text-wrap: balance; }
+.product-hero .hero-description { margin-bottom: 20px; max-width: 44rem; }
+.product-hero .hero-subtitle { margin-bottom: 30px; text-wrap: pretty; }
+.perspective-section .scenario-intro { max-width: 66ch; font-size: 1.1rem; line-height: 1.65; }
+.scenario-event { padding: 24px 28px; border: 1px solid var(--border-color); border-left: 3px solid var(--accent-color); background: var(--surface-color); }
+.scenario-event h3, .scenario-perspective h3 { font-size: clamp(1.35rem, 2.4vw, 2rem); margin: 8px 0; }
+.scenario-event p:not(.card-index), .scenario-perspective p:not(.card-index) { color: #45453f; line-height: 1.65; }
+.scenario-perspectives { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding-top: 20px; }
+.scenario-perspective { border-top: 2px solid var(--accent-color); padding: 22px 26px; background: rgba(255,255,255,.55); }
+.scenario-takeaway { margin-top: 24px; font-size: 1.1rem; line-height: 1.6; max-width: 74ch; }
+.core-capability-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.core-capability-grid .detail-card { border: 0; border-top: 2px solid var(--accent-color); padding: 22px 0 0; background: none; }
+.core-capability-grid { gap: 32px; }
+.studio-evidence { margin: 26px 0 8px; max-width: 880px; }
+.studio-evidence .studio-evidence-image { display: block; width: 100%; padding: 0; cursor: zoom-in; aspect-ratio: auto; overflow: hidden; border-radius: 0; }
+.studio-evidence .studio-evidence-image img { display: block; width: 100%; height: auto; object-fit: contain; }
+.studio-evidence .studio-evidence-image:hover { transform: none; }
+.studio-evidence .studio-evidence-image:hover img { transform: none; }
+.studio-evidence .media-caption { margin-top: 12px; }
+.text-action { display: inline-flex; gap: .75em; margin-top: 24px; text-decoration: none; color: var(--accent-color); font-weight: 700; border-bottom: 1px solid currentColor; padding-bottom: 4px; }
+.evaluation-section .cta-container { margin-top: 12px; }
+@media (max-width: 768px) {
+  .scenario-perspectives, .core-capability-grid { grid-template-columns: 1fr; }
+  .scenario-event, .scenario-perspective { padding: 20px; }
+  .core-capability-grid { gap: 24px; }
+  .product-hero .hero-description { margin-bottom: 16px; }
+}
+
+#studio, .perspective-section { scroll-margin-top: 85px; }
+.scenario-intro a, .perspective-section .media-caption a { color: var(--accent-color); text-decoration: underline; }
+@media (max-width: 768px) {
+  .product-hero .hero-content h1 { font-size: clamp(1.7rem, 8.5vw, 3.2rem) !important; max-width: 100%; text-wrap: balance; }
+  .product-hero::after { width: 100%; background: rgba(5,5,5,.34); }
+}

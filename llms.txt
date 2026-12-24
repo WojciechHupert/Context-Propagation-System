@@ -1,7 +1,7 @@
 Context Propagation System (CPS)
 
 Canonical site: https://contextpropagationsystem.com/
-Summary: CPS is an exploratory continuity and social-memory system for authored artificial worlds. It focuses on memory persistence, information propagation, lineage, containment, and observability.
+Summary: CPS is a simulation engine for AI characters and agents. It maintains individual perspectives, governs actions in shared worlds and records events for inspectable continuity. CPS4 is in active development; Lelit Distrikt is its first Unreal Engine case study.
 
 Primary pages:
 - Home: https://contextpropagationsystem.com/

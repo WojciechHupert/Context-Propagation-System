@@ -527,53 +527,19 @@ New world state and actor-specific evidence
 </table>
 <p>Both update receipts retained the original player source. Crucially, one character's correction did not instantly become everyone's knowledge, and a report that an animal had been found did not establish its physical location or safe containment as a world fact. Chris's later question and response show how new information changed the conversation. The simulation recorded the communication, not a physical search or capture.</p>
 <p>This is a positive example of attributed communication and correction, not a perfect run. It completed all 900 simulated seconds, with 12/13 mechanical checks passing; one resident's reflection freshness check failed, and the language provider recorded rate limiting (23 of 81 attempts). The independent transcript review verified the directly requested listener's delivery; recipient-truth coverage was unexercised in the automated product scorecard. An earlier one-hour Cobra run exposed continued repetition and attribution drift after the correction. The two configurations are not a controlled comparison.</p>
-<h3>Three one-hour development runs</h3>
-<p>On 23 December, three distinct archived standalone simulations in the Lelit setting completed their requested hour. All seven residents spoke in each run.</p>
-<table>
-<thead>
-<tr>
-<th>Scenario</th>
-<th style="text-align:right">Simulated duration</th>
-<th style="text-align:right">Spoken encounters</th>
-<th style="text-align:right">Accepted dialogue turns</th>
-<th style="text-align:right">Mechanical checks</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Storm Front</td>
-<td style="text-align:right">60 min</td>
-<td style="text-align:right">31</td>
-<td style="text-align:right">111</td>
-<td style="text-align:right">13/13</td>
-</tr>
-<tr>
-<td>Mysterious Book, first run</td>
-<td style="text-align:right">60 min</td>
-<td style="text-align:right">36</td>
-<td style="text-align:right">120</td>
-<td style="text-align:right">13/13</td>
-</tr>
-<tr>
-<td>Mysterious Book, second run</td>
-<td style="text-align:right">60 min</td>
-<td style="text-align:right">34</td>
-<td style="text-align:right">119</td>
-<td style="text-align:right">12/13</td>
-</tr>
-<tr>
-<td><strong>Combined</strong></td>
-<td style="text-align:right"><strong>180 min</strong></td>
-<td style="text-align:right"><strong>101</strong></td>
-<td style="text-align:right"><strong>350</strong></td>
-<td style="text-align:right"><strong>38/39</strong></td>
-</tr>
-</tbody>
-</table>
-<p>These are separate runs of two authored scenarios, not a single three-hour session. Counts come from the archived run coherence audit and accepted-utterance events. The third run failed the check for sustained dialogue dispatch without accepted speech near its end. The other two passed the defined mechanical checks. These measures describe continuity of operation and selected lifecycle invariants; they are not a score for narrative quality, generalisation, scalability or latency.</p>
-<p>A later 11-minute Storm Front diagnostic on 23 December recorded a warning moving from Auggie to Olivia and then to Lynda, with two confirmed deliveries. A shared rain-onset event was separately observed by Auggie, Olivia and Chris at distinct times. All 13 mechanical checks passed. This is complementary evidence of attributed delivery and actor-specific observation, distinct from the three hour-long runs and the Cobra diagnostic.</p>
+<h3 id="cobra-benchmark-method">Official Cobra benchmark</h3>
+<p>Cobra is a one-hour, multi-thread evaluation of attributed communication, correction delivery, commitments and practical follow-through. A player introduces a missing-animal report and later corrects it, while a newcomer asks residents for help finding work and accommodation. We record when a stimulus was actually delivered, what the residents knew, and what they decided or did. These are development evaluations, not controlled cross-product tests.</p>
+<table><thead><tr><th>Measure</th><th style="text-align:right">25 Dec</th><th style="text-align:right">26 Dec</th></tr></thead><tbody>
+<tr><td>Simulated duration</td><td style="text-align:right">60 min</td><td style="text-align:right">60 min</td></tr>
+<tr><td>Residents</td><td style="text-align:right">7</td><td style="text-align:right">7</td></tr>
+<tr><td>Local decisions</td><td style="text-align:right">2,450</td><td style="text-align:right">1,600</td></tr>
+<tr><td>Model attempts</td><td style="text-align:right">694</td><td style="text-align:right">229</td></tr>
+<tr><td>Mechanical checks</td><td style="text-align:right">12/13</td><td style="text-align:right">13/13</td></tr>
+</tbody></table>
+<p>Read-only event inspection confirms that every recorded local decision in both runs used hierarchical/v2 and had no individual model judgment call attached; the counts include 1,288 and 950 waits, respectively. Separate model attempts include expression, reflection and other tasks. Different providers, models, seeds and implementation versions prevent attributing the differences to architecture or inferring comparative cost. Test 2 delivered the all-clear to two residents with attribution, but repeated some information and left commitments unresolved. Its overall semantic product audit was unknown, not a pass. Earlier development runs on 23 December (three separate hours; 101 encounters; 350 turns; two 13/13 and one 12/13) remain additional bounded evidence.</p>
+<p>For commitments, distinguish executed outcomes from legitimate deferral, reprioritization, acknowledged misses and pending work. Accounted-for intention is not the same as task fulfillment. Later explanations must agree with recorded evidence; absence of a completed action is not necessarily a failure of character consistency. Future comparisons will report both outcomes with declared denominators, alongside costs, timing, recovery and semantic review. See <a href="https://contextpropagationsystem.com/how-does-it-work.html#cobra-benchmark">the public benchmark baseline</a>.</p>
 <h3>Validation programme</h3>
-<p>The next qualification work is to test matched scenarios and controls across seeds and providers, measuring correct information access, attributed delivery, recovery, meaningful outcomes, replay/restart and resource demand. Repeatable qualification of longer coherent runs, especially correction delivery, reduction of repeated dialogue, conditional follow-through and recovery, remains open, as does a full Unreal-attached validation. Character consistency and narrative quality must be assessed separately from mechanical validity.</p>
+<p>The next qualification work is to repeat matched Cobra runs and conduct a separate extended story-seeded benchmark, measuring correct information access, attributed delivery, recovery, meaningful outcomes, replay/restart, operating cost and resource demand. No measured environmental advantage or comparative scalability is yet established. Repeatable qualification of longer coherent runs, especially correction delivery, reduction of repeated dialogue, conditional follow-through and recovery, remains open, as does a full Unreal-attached validation. Character consistency and narrative quality must be assessed separately from mechanical validity.</p>
 <h2>8. Applications and research direction</h2>
 <p>The architecture opens several lines of application. Their commercial readiness depends on the specific use case and integration:</p>
 <ul>

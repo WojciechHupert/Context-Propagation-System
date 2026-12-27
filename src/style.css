@@ -5112,3 +5112,21 @@ body:has(.cps-home-clean) .site-header { background:#171717 !important; backdrop
     .cps-current-page .homepage-section-header { margin-bottom:17px; }
   }
 }
+
+/* Cobra benchmark: replaceable, compact dated evidence. */
+.cobra-benchmark { max-width:880px; scroll-margin-top:100px; padding:24px 0; border-top:1px solid var(--border-color); border-bottom:1px solid var(--border-color); }
+.cobra-results { width:100%; table-layout:fixed; border-collapse:collapse; margin:1.5rem 0 1rem; text-align:left; font-variant-numeric:tabular-nums; }
+.cobra-results caption { text-align:left; font:500 .78rem "IBM Plex Mono",monospace; color:var(--muted-color); margin-bottom:.75rem; }
+.cobra-results th, .cobra-results td { padding:.85rem .55rem; border-bottom:1px solid var(--border-color); vertical-align:top; overflow-wrap:normal; }
+.cobra-results th { font-size:.85rem; font-weight:600; }
+.cobra-results th:first-child { width:16%; padding-left:0; }
+.cobra-results td { font-size:.96rem; }
+.cobra-checks { display:flex; flex-direction:column; gap:.35rem; }
+.cobra-meter { display:block; height:3px; background:var(--border-color); max-width:6rem; }
+.cobra-meter > span { display:block; height:100%; background:var(--accent-color); }
+@media (max-width:560px){
+  .cobra-results th,.cobra-results td { padding:.65rem .22rem; font-size:.68rem; }
+  .cobra-results th:first-child { width:14%; }
+  .cobra-results thead th { overflow-wrap:anywhere; }
+  .cobra-results td { white-space:nowrap; }
+}

@@ -26,5 +26,5 @@ LLMs: https://contextpropagationsystem.com/llms.txt
 Info: https://contextpropagationsystem.com/how-does-it-work.html
 Whitepaper: https://contextpropagationsystem.com/whitepaper.html
 Whitepaper-PDF: https://contextpropagationsystem.com/CPS_Whitepaper_December_2026.pdf
-Description: CPS is a simulation engine for AI characters and agents in authored worlds, narrative experiences and other simulations, with individual knowledge, world rules and inspectable continuity.
+Description: CPS is a simulation engine for AI characters and agents in authored worlds, narrative experiences and other simulations, with individual knowledge, world rules, attributed communication and an inspectable Cause-and-Effect Ledger. The current CPS4 build is in active development; longer-run narrative continuity and reliable follow-through remain areas of qualification.
 Keywords: Context Propagation System, CPS, social memory, continuity system, artificial worlds, authored simulations, NPC memory, information propagation, Lelit Distrikt.

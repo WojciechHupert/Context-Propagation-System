@@ -8,7 +8,7 @@
     <script type="module" src="src/privacy.js"></script>
 
     <title>CPS | Technical whitepaper · December 2026</title>
-    <meta name="description" content="CPS4 technical whitepaper: architecture, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
+    <meta name="description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
     <meta name="author" content="Wojciech Hupert" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <link rel="canonical" href="https://contextpropagationsystem.com/whitepaper.html" />
@@ -21,16 +21,17 @@
     <meta property="og:site_name" content="CPS" />
     <meta property="og:url" content="https://contextpropagationsystem.com/whitepaper.html" />
     <meta property="og:title" content="CPS | Technical whitepaper · December 2026" />
-    <meta property="og:description" content="CPS4 technical whitepaper: architecture, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
+    <meta property="og:description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
     <meta property="og:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta property="og:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
     <meta property="article:author" content="Wojciech Hupert" />
     <meta property="article:published_time" content="2026-12-24" />
+    <meta property="article:modified_time" content="2026-12-27" />
 
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://contextpropagationsystem.com/whitepaper.html" />
     <meta property="twitter:title" content="CPS | Technical whitepaper · December 2026" />
-    <meta property="twitter:description" content="CPS4 technical whitepaper: architecture, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
+    <meta property="twitter:description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
     <meta property="twitter:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta name="twitter:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
 
@@ -42,6 +43,7 @@
         "description": "The CPS technical whitepaper presents a working bounded architecture for persistent, inspectable artificial worlds.",
         "url": "https://contextpropagationsystem.com/whitepaper.html",
         "datePublished": "2026-12-24",
+        "dateModified": "2026-12-27",
         "author": {
           "@type": "Person",
           "name": "Wojciech Hupert"
@@ -388,7 +390,7 @@
       <main class="whitepaper-page">
         <div class="whitepaper-shell">
           <section class="whitepaper-panel whitepaper-hero">
-            <div class="whitepaper-hero-copy"><div><p class="whitepaper-kicker">Technical whitepaper / December 2026</p><h1 class="whitepaper-title">CPS</h1><p class="whitepaper-subtitle">Persistent context and inspectable consequences in multi-character simulations.</p></div><p class="whitepaper-meta">Wojciech Hupert · Shape Seeds<br>Version 2.0 · December 2026</p></div>
+            <div class="whitepaper-hero-copy"><div><p class="whitepaper-kicker">Technical whitepaper / December 2026</p><h1 class="whitepaper-title">CPS</h1><p class="whitepaper-subtitle">Persistent context and inspectable consequences in multi-character simulations.</p></div><p class="whitepaper-meta">Wojciech Hupert · Shape Seeds<br>Version 2.0 · Updated 27 December 2026</p></div>
             <aside class="whitepaper-download"><div><h2>Read the current paper.</h2><p>Architecture, recorded simulation evidence and the research direction behind autonomous character worlds.</p></div><div class="whitepaper-actions"><a class="whitepaper-button" href="CPS_Whitepaper_December_2026.pdf" download>Download PDF ↓</a></div></aside>
           </section>
           <article class="whitepaper-panel paper-content"><h2>Abstract</h2>
@@ -421,7 +423,7 @@
 </tr>
 <tr>
 <td>Anima</td>
-<td>Individual experience, needs, attention, relevance and local decision calculation.</td>
+<td>Individual experience, needs, attention, relevance, personal knowledge and local decision calculation.</td>
 </tr>
 <tr>
 <td>Agenda</td>
@@ -429,7 +431,7 @@
 </tr>
 <tr>
 <td>Forum</td>
-<td>Encounters, speech, audience, communication admission and social execution.</td>
+<td>Encounters, speech, audience, attributed communication and social execution.</td>
 </tr>
 <tr>
 <td>JEV and language providers</td>
@@ -441,7 +443,7 @@
 </tr>
 <tr>
 <td>Observatory / CPS Studio</td>
-<td>Operator-facing read projections of the world, actors, dialogue, decisions, activity and execution evidence.</td>
+<td>Operator-facing read projections of the world, actors, dialogue, decisions, activity and execution evidence, including the Cause-and-Effect Ledger and Case Registry.</td>
 </tr>
 </tbody>
 </table>
@@ -461,13 +463,13 @@ New world state and actor-specific evidence
                     ↺
 </code></pre>
 <p>A scheduled meeting may fail to take place even when both participants arrive at different times. A report of an event may be accepted as testimony without confirming that it is true. An actor can learn about a world event later than another actor. The runtime keeps these cases distinct instead of flattening them into one global transcript.</p>
-<p>In speaking, the actor and available social context shape what is proposed; Forum admits accepted dialogue, with structured communication evidence binding selected claims and their audience. Where a bound writer act and independent scene reading agree, a confirmed delivery can be recorded. Not all conversation pathways have equivalent evidence coverage yet.</p>
+<p>In speaking, the actor and available social context shape what is proposed; Forum admits accepted dialogue, with structured communication evidence binding selected claims and their audience. Where a bound writer act and independent scene reading agree, a confirmed delivery can be recorded. Not all conversation pathways have equivalent evidence coverage yet. The actor-local ledger now records source-bound testimony, update versions, witnesses, recipients and bystanders, and distinguishes exposure from acknowledgment. Corrections can supersede earlier information; shared plans and conditional commitments remain separate from confirmed outcomes. The implementation retains unresolved matters without assuming every character must act on every event.</p>
 <h2>4. Personal knowledge, propagation and continuity</h2>
 <p>Authored material defines identities, relationships, places, history and setting. Versioned admissions and actor-local runtime records determine which information is available in a particular context. An observed event, attributed speech and an inferred meaning are distinct sources. Knowledge can travel through actual communication, not by automatically granting every actor access to the world's complete record.</p>
 <p>Matters support individual ongoing interests, concerns, requests and practical follow-through. Native event and experience records persist; optional Hindsight retrieval accesses admitted source-bound evidence without becoming authoritative over canon or actor decisions. Retrieval is not itself proof of memory use. A meaningful continuity evaluation checks how prior experience enters a later decision or action.</p>
 <p>The most promising application of these mechanisms is narrative that develops through interaction and consequence. Story situations, authored motivations, a bounded story director and changing world conditions already support scenarios in which residents respond to one another and to the world. The research direction is to extend the richness, consistency and reach of these consequences while retaining the ability to inspect them.</p>
 <h2>5. CPS Studio: making behaviour inspectable</h2>
-<p>Studio is the workspace for operating the simulation, following its timeline and examining evidence from the perspective of individual residents. Its views encompass dialogue, a world map, resident state and memory, the Agenda, activity and operational records. Recent work introduces actor event-history projections with exact source links and a replay cutoff, so an operator can see when a resident learned something relative to a world publication.</p>
+<p>Studio is the workspace for operating the simulation, following its timeline and examining evidence from the perspective of individual residents. Its views encompass dialogue, a world map, resident state and memory, the Agenda, activity and operational records. Actor event-history projections retain source links and a replay cutoff. The read-only Cause-and-Effect Ledger and Case Registry provide 3D/2D navigation, time rewind and event inspection. They bring linked events, individual perspectives, knowledge changes and action outcomes into one workspace without granting its global view to characters in the simulation.</p>
 <p>A useful trace distinguishes the proposed action, its selection, execution or refusal, and the recorded result. It can expose why a planned meeting was missed or why a resident knows about a reported event. Evidence coverage varies by mechanism; an absent link is not a warrant to invent a causal explanation.</p>
 <p>CPS Studio is illustrated by a saved development simulation below. The example is an operator view, not a reconstruction of the Cobra diagnostic.</p>
 <figure><img src="screenshots/cps4-events-dec2026.webp" alt="CPS Studio saved development run, showing actor timelines and recorded outcomes"><figcaption>CPS Studio, 23 December 2026: operator view of a saved development simulation.</figcaption></figure>
@@ -480,6 +482,9 @@ New world state and actor-specific evidence
 <p><a id="evaluation"></a></p>
 <h2>7. Evaluation: language, knowledge and consequence</h2>
 <p>The evaluation follows an event through perception, attributed delivery, local context, decisions, execution and recorded consequence. A fluent conversation alone is not evidence of coherent long-duration behaviour.</p>
+<h3>New developments in the Book scenario</h3>
+<p>In a 30-minute standalone development simulation on 26 December, a new handbill was introduced in Central Square in the context of a mysterious book. Six residents physically inspected it at distinct times. Conversations developed a shared proposal to compare the book and its claims against Eliot’s atlas and Lynda’s canvases, neither of which was specified as an investigation method by the authored scenario or the handbill. The recorded proposal is evidence of a shared plan, not a completed investigation. The run passed all 13 mechanical checks, but repetition and incomplete follow-through remained.</p>
+<p>Two further archived runs on 26–27 December tested Book and Cobra scenarios. The Book run recorded 83 accepted resident dialogue turns, 44 with structured communication acts, and inspections by seven distinct residents. The Cobra run recorded 176 accepted resident turns, 83 with structured acts; the warning retained its attribution and some speakers distinguished hearsay from direct knowledge. The player's later correction was not delivered to its intended recipient while he was talking. Both runs passed 12 of 13 mechanical checks. These are development results, not release qualification or a narrative-quality benchmark.</p>
 <h3>The missing cobra: information changes as it travels</h3>
 <p>In a standalone, 15-minute development diagnostic on 20 December, the player told Auggie that a cobra was missing. The player later reported finding it and asked Auggie to notify the people he had told. The subsequent conversations were recorded as part of the simulation, not scripted dialogue.</p>
 <table class="cobra-evidence-table">
@@ -568,7 +573,7 @@ New world state and actor-specific evidence
 <p>These are separate runs of two authored scenarios, not a single three-hour session. Counts come from the archived run coherence audit and accepted-utterance events. The third run failed the check for sustained dialogue dispatch without accepted speech near its end. The other two passed the defined mechanical checks. These measures describe continuity of operation and selected lifecycle invariants; they are not a score for narrative quality, generalisation, scalability or latency.</p>
 <p>A later 11-minute Storm Front diagnostic on 23 December recorded a warning moving from Auggie to Olivia and then to Lynda, with two confirmed deliveries. A shared rain-onset event was separately observed by Auggie, Olivia and Chris at distinct times. All 13 mechanical checks passed. This is complementary evidence of attributed delivery and actor-specific observation, distinct from the three hour-long runs and the Cobra diagnostic.</p>
 <h3>Validation programme</h3>
-<p>The next qualification work is to test matched scenarios and controls across seeds and providers, measuring correct information access, attributed delivery, recovery, meaningful outcomes, replay/restart and resource demand. Full-hour coverage after the latest actor-history changes and a full Unreal-attached validation remain open. Character consistency and narrative quality must be assessed separately from mechanical validity.</p>
+<p>The next qualification work is to test matched scenarios and controls across seeds and providers, measuring correct information access, attributed delivery, recovery, meaningful outcomes, replay/restart and resource demand. Repeatable qualification of longer coherent runs, especially correction delivery, reduction of repeated dialogue, conditional follow-through and recovery, remains open, as does a full Unreal-attached validation. Character consistency and narrative quality must be assessed separately from mechanical validity.</p>
 <h2>8. Applications and research direction</h2>
 <p>The architecture opens several lines of application. Their commercial readiness depends on the specific use case and integration:</p>
 <ul>

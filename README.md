@@ -1,29 +1,17 @@
 # CPS Website
-[![Deploy static content to Pages](https://github.com/WojciechHupert/Moirai_Website/actions/workflows/deploy.yml/badge.svg)](https://github.com/WojciechHupert/Moirai_Website/actions/workflows/deploy.yml)
+[![Deploy static content to Pages](https://github.com/WojciechHupert/Context-Propagation-System/actions/workflows/deploy.yml/badge.svg)](https://github.com/WojciechHupert/Context-Propagation-System/actions/workflows/deploy.yml)
 
-[**Live Demo**](https://WojciechHupert.github.io/Moirai_Website/)
+[**Live website**](https://contextpropagationsystem.com/)
 
-This folder contains the public website for the **CPS (Context Propagation System) Engine**.
+This repository contains the public website for the **Context Propagation System (CPS)**, an independently developed simulation and narrative engine for autonomous characters in authored worlds.
 
-Local project-root path: `CPS-Website/`
+## CPS Engine and Studio
 
-## Vision
+CPS keeps shared world state distinct from each character's identity, experience and knowledge. Characters choose among available actions; model-generated language does not establish world facts. The actor-local ledger tracks source-bound communication, corrections, exposure and acknowledgment. CPS Studio is the separate simulation workspace, with a read-only Cause-and-Effect Ledger, Case Registry, event inspection and replay.
 
-CPS is an exploratory infrastructure for social memory: a prototype for worlds where information has consequences. It explores what happens when information does not disappear after a conversation, but enters a shared social memory that can propagate, mutate, be constrained, and later be recalled inside artificial social environments.
+Lelit Distrikt is the first narrative game built with CPS. Its existing Unreal Engine integration supports resident movement, speech and player interaction. In a recorded Book simulation, six residents inspected a new handbill and independently developed an investigation plan; the investigation was not completed in that run. Reliable follow-through and longer narrative continuity remain in development.
 
-Lelit Distrikt is one bounded visual endpoint for experiencing CPS through characters, atmosphere, and authored conversational theatre. It is not the system itself, and the current technical focus is not a game, a full society simulator, or an open-ended living world.
-
-This website explains the public CPS concept, system architecture, use cases, and visual language. CPS Studio is the separate proof and inspection surface for local runtime validation and administration.
-
-The internal operations app is separate: `tools/CPS_Studio/frontend-v3/` is CPS Studio for local runtime inspection and administration. It is not this public website.
-
-## Core Component
-
-### CPS Engine (Persistence)
-A dual-layer memory model that separates canonical historical truth from volatile, humanized recall. CPS is responsible for making memory socially consequential by giving information lineage, containment rules, propagation paths, and the possibility of later recall with drift.
-
-Lelit Distrikt v1 remains a bounded demonstrator rather than a general life simulator. Its small cast and authored frame exist to make CPS inspectable, not to imply a complete society model.
-
+The site presents current capabilities and development evidence; it is not the simulation runtime itself. See the [product overview](https://contextpropagationsystem.com/onepager.html) and [technical paper](https://contextpropagationsystem.com/whitepaper.html).
 
 ## Tech Stack
 
@@ -71,7 +59,7 @@ npm run build
   - `style.css`: Global design system and typography.
   - `system.css`: Layout and component styles for the system page.
 - `public/`: Static assets (Logos, Illustrations, Social Previews).
-- `references/`: Detailed project specifications and "Source of Truth" documents.
+- `references/`: Historical project and website reference documents; the live product pages describe current public capabilities.
 
 ---
 

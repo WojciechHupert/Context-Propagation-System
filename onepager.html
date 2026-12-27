@@ -65,8 +65,8 @@
       .brochure-art img{width:100%;height:auto;max-height:430px;object-fit:contain;display:block}
       .brochure-bottom .brochure-wrap{padding-top:39px;padding-bottom:38px}
       .brochure-proof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px;align-items:start;padding-bottom:26px;border-bottom:1px solid #ac9f91}
-      .brochure-number{display:block;color:#a42e25;font:650 clamp(2.8rem,6vw,4.7rem)/.95 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.06em;margin-bottom:8px}
-      .brochure-metric{display:block;font:600 1.08rem/1.2 "Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+      .cps-current-page .cps-brochure .brochure-evidence-heading{color:#a42e25;font-size:clamp(2rem,4vw,3.2rem);line-height:1.04;margin-bottom:12px;max-width:16ch}
+
       .brochure-date{font-size:.77rem;line-height:1.35;color:#675f56;margin:7px 0 0}
       .brochure-proof p,.brochure-copy p{font-size:.99rem;line-height:1.5;margin:0 0 9px;color:#312d27}
       .brochure-proof p:last-child,.brochure-copy p:last-child{margin-bottom:0}
@@ -105,7 +105,7 @@
         .brochure-art img{max-height:91mm}
         .brochure-bottom{display:flex;flex:1}.brochure-bottom .brochure-wrap{padding:7mm 13mm 8mm;display:flex;flex:1;flex-direction:column}
         .brochure-proof{grid-template-columns:.75fr 1.25fr;gap:6mm;padding-bottom:6mm}
-        .brochure-number{font-size:39pt}.brochure-metric{font-size:11pt}.brochure-date{font-size:8.5pt}
+        .cps-current-page .cps-brochure .brochure-evidence-heading{font-size:23pt;line-height:1.02;margin-bottom:3mm}.brochure-date{font-size:8.5pt}
         .brochure-proof p,.brochure-copy p{font-size:11pt;line-height:1.37;margin-bottom:2.2mm}.brochure-proof .brochure-date{font-size:9.5pt;line-height:1.35}
         .brochure-copy{grid-template-columns:1fr 1fr;gap:7mm;padding:6mm 0}
         .cps-current-page .cps-brochure h2{font-size:17pt;margin-bottom:2.4mm}
@@ -134,7 +134,7 @@
         <section class="brochure-bottom" aria-label="Product evidence and next step">
           <div class="brochure-wrap">
             <div class="brochure-proof">
-              <div><span class="brochure-label">Simulation test · 26 Dec 2026</span><strong class="brochure-number">1,600</strong><span class="brochure-metric">ordinary character decisions</span><p class="brochure-date">Seven residents · one simulated hour<br>Waiting, moving and choosing activities, without a separate model call for each choice.</p></div>
+              <div><span class="brochure-label">Simulation test · 26 Dec 2026</span><h2 class="brochure-evidence-heading">Characters learn from one another.</h2><p class="brochure-date">In one simulated hour, seven residents made 1,600 routine choices, including waiting, movement and selecting activities, without a separate AI model call for each choice.</p></div>
               <div><p>Cobra is a repeatable test of how characters share information and respond to change. A player reports a missing pet snake, then reports finding it. Two residents learn the correction through later conversations, rather than knowing it automatically.</p><p>All 13 automated checks of the simulation’s internal rules passed. Some conversations repeated information and some commitments remained unresolved. <a href="how-does-it-work.html#cobra-benchmark">Read the benchmark.</a></p></div>
             </div>
             <div class="brochure-copy">

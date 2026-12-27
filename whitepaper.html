@@ -8,7 +8,7 @@
     <script type="module" src="src/privacy.js"></script>
 
     <title>CPS | Technical whitepaper · December 2026</title>
-    <meta name="description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
+    <meta name="description" content="CPS4 technical whitepaper: developing stories, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
     <meta name="author" content="Wojciech Hupert" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <link rel="canonical" href="https://contextpropagationsystem.com/whitepaper.html" />
@@ -21,7 +21,7 @@
     <meta property="og:site_name" content="CPS" />
     <meta property="og:url" content="https://contextpropagationsystem.com/whitepaper.html" />
     <meta property="og:title" content="CPS | Technical whitepaper · December 2026" />
-    <meta property="og:description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
+    <meta property="og:description" content="CPS4 technical whitepaper: developing stories, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
     <meta property="og:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta property="og:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
     <meta property="article:author" content="Wojciech Hupert" />
@@ -31,7 +31,7 @@
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://contextpropagationsystem.com/whitepaper.html" />
     <meta property="twitter:title" content="CPS | Technical whitepaper · December 2026" />
-    <meta property="twitter:description" content="CPS4 technical whitepaper: individual knowledge, autonomous decisions, the Cause-and-Effect Ledger, recorded simulation evidence and research direction." />
+    <meta property="twitter:description" content="CPS4 technical whitepaper: developing stories, individual knowledge, autonomous decisions, recorded simulation evidence and research direction." />
     <meta property="twitter:image" content="https://contextpropagationsystem.com/og-share.png" />
     <meta name="twitter:image:alt" content="Context Propagation System: persistent context, provenance and consequence across time." />
 
@@ -43,7 +43,7 @@
         "description": "The CPS technical whitepaper presents a working bounded architecture for persistent, inspectable artificial worlds.",
         "url": "https://contextpropagationsystem.com/whitepaper.html",
         "datePublished": "2026-12-24",
-        "dateModified": "2026-12-27",
+        "dateModified": "2026-12-28",
         "author": {
           "@type": "Person",
           "name": "Wojciech Hupert"
@@ -390,11 +390,11 @@
       <main class="whitepaper-page">
         <div class="whitepaper-shell">
           <section class="whitepaper-panel whitepaper-hero">
-            <div class="whitepaper-hero-copy"><div><p class="whitepaper-kicker">Technical whitepaper / December 2026</p><h1 class="whitepaper-title">CPS</h1><p class="whitepaper-subtitle">Persistent context and inspectable consequences in multi-character simulations.</p></div><p class="whitepaper-meta">Wojciech Hupert · Shape Seeds<br>Version 2.0 · Updated 27 December 2026</p></div>
+            <div class="whitepaper-hero-copy"><div><p class="whitepaper-kicker">Technical whitepaper / December 2026</p><h1 class="whitepaper-title">CPS</h1><p class="whitepaper-subtitle">Persistent context and inspectable consequences in multi-character simulations.</p></div><p class="whitepaper-meta">Wojciech Hupert · Shape Seeds<br>Version 2.0 · Updated 28 December 2026</p></div>
             <aside class="whitepaper-download"><div><h2>Read the current paper.</h2><p>Architecture, recorded simulation evidence and the research direction behind autonomous character worlds.</p></div><div class="whitepaper-actions"><a class="whitepaper-button" href="CPS_Whitepaper_December_2026.pdf" download>Download PDF ↓</a></div></aside>
           </section>
           <article class="whitepaper-panel paper-content"><h2>Abstract</h2>
-<p>CPS is a simulation engine for autonomous characters in games and interactive experiences, designed to preserve context across interactions, participants and time. It keeps what actually happens in the world distinct from what each participant knows and experiences. It connects their ongoing intentions to decisions and actions, keeping a record of what actually took place. Language models contribute interpretation and expression within a structured runtime rather than acting as the authority over the world.</p>
+<p>CPS is a simulation engine <strong>for autonomous characters in games and interactive experiences</strong>, designed to preserve context across interactions, participants and time as stories develop. It keeps what actually happens in the world distinct from what each participant knows and experiences. It connects their ongoing intentions to decisions and actions, keeping a record of what actually took place. Language models contribute interpretation and expression within a structured runtime rather than acting as the authority over the world.</p>
 <p>The framework is developed and tested using a small-town setting, Lelit Distrikt, and observed through CPS Studio, the workspace for running and examining simulations. The principal recorded benchmarks discussed here use seven AI-driven residents. A separate integration connects the simulation to characters in an Unreal Engine game prototype. This paper describes the architecture, selected recorded results, and the path towards more expressive, persistent narrative worlds and other continuity-dependent AI systems.</p>
 <h2>1. Motivation: an interaction should have a history</h2>
 <p>Language generation can make a conversation sound convincing. Maintaining the state that would make it meaningful in a continuing world is a different engineering problem. A character should be able to learn something from another character, retain its origin, interpret it in their own context, and later use it when selecting a relevant action. A decision needs to survive beyond the instant in which it was made; an attempted action must not become a completed one merely because a model described it.</p>
@@ -436,6 +436,10 @@
 <tr>
 <td>Language-model interface (JEV)</td>
 <td>Provides interpretation, advice and proposed dialogue under explicit constraints. The engine selects routine actions; model output alone cannot establish world facts.</td>
+</tr>
+<tr>
+<td>Story director</td>
+<td>Bounded proposals for new materials or investigative intentions from current context and creator direction. Accepted effects require authority and evidence validation.</td>
 </tr>
 <tr>
 <td>Core</td>
@@ -482,7 +486,10 @@ New world state and actor-specific evidence
 <p><a id="evaluation"></a></p>
 <h2>7. Evaluation: language, knowledge and consequence</h2>
 <p>The evaluation tracks who witnessed an event, who was told about it and by whom, what each character knew, what they decided, and whether their actions produced the recorded result. A fluent conversation alone is not evidence of coherent long-duration behaviour.</p>
-<h3>Residents propose an investigation</h3>
+<h3 id="story-development">Evidence-led story development</h3>
+<p>Characters living in an enclosed world discover an artifact that suggests another world exists beyond their own. Their discovery sets a new story in motion.</p>
+<p>In a standalone development test on 27–28 December (run <code>0c0af2fa</code>), a resident discovered a travel artifact at elapsed second 10. The story director used current context to propose additional materials; committed developments at seconds 152 and 351 introduced documents. At 209 seconds the director introduced a sourced investigative intention. Separate artifact-inspection events at 499 and 500 seconds reference the creation records of those two documents. Another material committed at 873 seconds was inspected at 878 seconds and by four other residents over the following 165 seconds. A fourth document introduced at 1430 seconds was inspected at 1536 seconds. These are recorded changes and observations rather than dialogue assertions. The investigation remained unfinished. The new mechanism separates authored direction, validated developments, character decisions and actual outcomes; longer-run coherence and reliable follow-through are evaluated separately.</p>
+<h3>Residents propose an investigation: earlier evidence</h3>
 <p>In a 30-minute standalone development simulation on 26 December, a notice about a mysterious book appeared in a town square. Six residents physically inspected it at different times. Their conversations produced a proposal to compare the book with an atlas and paintings owned by two residents. Neither method had been specified by the scenario or the notice. The recorded proposal is evidence of a shared plan, not a completed investigation. The run passed all 13 automated checks of internal simulation rules, but conversations repeated information and the proposed investigation remained unfinished.</p>
 <p>Two further archived runs on 26–27 December tested the mysterious-book scenario and the missing-snake scenario described below. In the book test, seven residents inspected the notice; 44 of 83 accepted resident dialogue turns included structured records of what was communicated. In the snake test, 83 of 176 accepted turns included such records. Residents retained the origin of the warning, and some distinguished hearsay from direct knowledge. The player's later correction was not delivered to its intended recipient while he was talking. Both runs passed 12 of 13 automated system checks; these results do not establish narrative quality or production readiness.</p>
 <h3>The missing cobra: information changes as it travels</h3>
@@ -543,7 +550,7 @@ New world state and actor-specific evidence
 <h2>8. Applications and research direction</h2>
 <p>The architecture opens several lines of application. Their commercial readiness depends on the specific use case and integration:</p>
 <ul>
-<li>Games and interactive narrative: characters whose experiences persist after a player leaves, and whose relationships and information can shape later encounters.</li>
+<li>Games and interactive narrative: evolving situations and characters whose experiences persist after a player leaves, with earlier decisions and knowledge shaping later encounters.</li>
 <li>Multi-character AI experiences: continuity across interactions, participant-specific history and inspectable context boundaries.</li>
 <li>Simulation and interactive installations: scenarios where observers can explore the different information held by participants and the consequences of their actions.</li>
 <li>Research and tooling: inspectable agent communication, attributable state transitions and controls for evaluating continuity.</li>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="580" viewBox="0 0 720 580" role="img" aria-labelledby="title description">
+  <title id="title">One world, three perspectives</title>
+  <desc id="description">An abstract vermilion print of three residents on interconnected architectural planes. Their individual paths converge and then diverge. An editorial metaphor for the CPS simulation, not gameplay footage.</desc>
+  <defs>
+    <pattern id="ink" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 1h8M0 6h8" stroke="#131212" stroke-width=".55" opacity=".23"/><circle cx="2" cy="3" r=".55" fill="#131212" opacity=".5"/><circle cx="6" cy="7" r=".35" fill="#f1ecd9" opacity=".35"/></pattern>
+    <pattern id="cross" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)"><path d="M0 0v9" stroke="#e7624e" opacity=".26" stroke-width="1"/></pattern>
+    <g id="person">
+      <path d="M-9 10Q-18 25-13 42L-7 58-12 77-3 80 4 58 11 80 19 76 12 54 15 34 27 46 32 41 16 15 8 10Z" fill="#161414"/>
+      <circle cx="0" cy="1" r="10" fill="#161414"/>
+      <path d="M-2 17 4 55M-9 26-15 45" stroke="#e7624e" stroke-width="1.1" opacity=".7"/>
+    </g>
+  </defs>
+  <!-- Isometric architectural planes, deliberately unfinished at their edges. -->
+  <g stroke-linejoin="round">
+    <path d="M84 360 353 205 644 373 375 527Z" fill="#a6372e"/>
+    <path d="M84 360v38l291 169v-40Z" fill="#6c2926"/>
+    <path d="M375 527 644 373v38L375 567Z" fill="#451c1a"/>
+    <path d="M84 360 353 205 644 373 375 527Z" fill="url(#ink)"/>
+    <path d="M97 364 375 525 631 377" fill="none" stroke="#e7624e" stroke-width="1.3" opacity=".7"/>
+    <!-- Three separate platforms around a shared square. -->
+    <path d="M105 292 249 209 382 286 237 369Z" fill="#e7624e"/>
+    <path d="M105 292v27l132 77v-27Z" fill="#8f302a"/>
+    <path d="M237 369 382 286v27l-145 83Z" fill="#b64537"/>
+    <path d="M105 292 249 209 382 286 237 369Z" fill="url(#ink)"/>
+    <path d="M338 195 459 125 606 210 485 280Z" fill="#cd4b3b"/>
+    <path d="M338 195v35l147 85v-35Z" fill="#8f302a"/>
+    <path d="M485 280 606 210v35l-121 70Z" fill="#a5382f"/>
+    <path d="M338 195 459 125 606 210 485 280Z" fill="url(#ink)"/>
+    <path d="M328 397 460 320 596 399 464 476Z" fill="#f07862"/>
+    <path d="M328 397v24l136 79v-24Z" fill="#a83c31"/>
+    <path d="M464 476 596 399v24l-132 77Z" fill="#c94c3b"/>
+    <path d="M328 397 460 320 596 399 464 476Z" fill="url(#ink)"/>
+    <!-- Tight connecting steps / paths: the shared world does not collapse the perspectives. -->
+    <path d="M266 352 357 300 406 328 315 382Z" fill="#d85846"/>
+    <path d="M315 382 406 328v18l-91 53Z" fill="#7b2b26"/>
+    <path d="M408 295 462 264 488 279 434 310Z" fill="#ee6d55"/>
+    <path d="M353 365 411 332 438 348 379 382Z" fill="#d85846"/>
+    <path d="M86 357 375 525 644 371M117 394 375 544 621 401" stroke="#f08a70" stroke-width="1" fill="none" opacity=".46"/>
+    <!-- Striking vertical walls, a restrained brutalist spatial metaphor. -->
+    <path d="M130 278 130 155 226 100 226 223Z" fill="#b84135"/>
+    <path d="M226 100 243 110 243 233 226 223Z" fill="#7c2d27"/>
+    <path d="M130 155 226 100 243 110 147 165Z" fill="#eb6d57"/>
+    <path d="M130 278 130 155 226 100 226 223Z" fill="url(#cross)"/>
+    <path d="M492 151V55l78 45v96Z" fill="#a83b31"/>
+    <path d="M492 55 507 46 585 91 570 100Z" fill="#e7624e"/>
+    <path d="M570 100 585 91v96l-15 9Z" fill="#6b2925"/>
+    <path d="M492 151V55l78 45v96Z" fill="url(#ink)"/>
+  </g>
+  <!-- Distinct residents placed in different locations, not a literal simulation capture. -->
+  <g opacity=".95">
+    <use href="#person" transform="translate(255 227) scale(.73)"/>
+    <use href="#person" transform="translate(459 149) scale(.73)"/>
+    <use href="#person" transform="translate(465 352) scale(.73)"/>
+  </g>
+  <!-- Traces are cut in dark ink; individual paths converge on a shared event. -->
+  <g fill="none" stroke="#151414" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 7">
+    <path d="M253 293 300 320 363 286 421 320 465 346"/>
+    <path d="M459 214 430 243 363 286"/>
+  </g>
+  <circle cx="363" cy="286" r="7" fill="#151414" stroke="#f1ecd9" stroke-width="1.6"/>
+  <g stroke="#e7624e" opacity=".75" stroke-width="1" fill="none"><path d="M66 429h30M81 414v30M626 297h30M641 282v30M335 95h30M350 80v30"/><path d="M353 205 353 132" stroke-dasharray="2 6"/></g>
+</svg>

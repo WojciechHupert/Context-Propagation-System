@@ -24,6 +24,7 @@ function initLightbox() {
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const captionText = document.getElementById('caption');
+  const originalLink = document.getElementById('lightbox-original');
   const closeBtn = document.querySelector('.close-modal');
   const lightboxTriggers = document.querySelectorAll('.cps-interface-slide');
 
@@ -31,6 +32,8 @@ function initLightbox() {
 
   lightboxTriggers.forEach(trigger => {
     trigger.addEventListener('click', (e) => {
+      // A standalone image can be pinched and zoomed on narrow touch displays.
+      if (trigger.matches('a[target="_blank"]') && (window.matchMedia('(max-width: 640px), (pointer: coarse)').matches || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
       e.preventDefault();
       const img = trigger.querySelector('img');
       const dataFull = trigger.getAttribute('data-full');
@@ -41,6 +44,8 @@ function initLightbox() {
 
       lightbox.style.display = 'block';
       lightboxImg.src = fullSrc;
+      lightboxImg.alt = altText || "";
+      if (originalLink) originalLink.href = fullSrc;
       captionText.textContent = altText;
       document.body.style.overflow = 'hidden'; // Prevent scrolling
       closeBtn?.focus();

@@ -49,407 +49,67 @@
 
     <link rel="stylesheet" href="src/style.css">
     <style>
-      .onepager-page {
-        padding: 114px 40px 72px;
+      .cps-brochure{--ink:#141313;--paper:#f1ecd9;--red:#e7624e;background:var(--paper);color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif}
+      .cps-brochure *{box-sizing:border-box}
+      .cps-brochure section{border:0;padding:0}
+      .cps-current-page .cps-brochure .brochure-heading{font-family:Didot,"Bodoni MT",Georgia,serif;font-weight:400;text-transform:none;font-size:clamp(2.6rem,6.1vw,5.4rem);line-height:.98;letter-spacing:-.043em;margin:0 0 22px;max-width:14ch;color:var(--paper);text-wrap:balance}
+      .brochure-top{background:#121211;color:var(--paper)}
+      .brochure-wrap{width:100%;max-width:1070px;margin:0 auto;padding:52px 44px}
+      .brochure-mark{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 30px}
+      .brochure-mark strong{font:800 2rem/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.08em;color:var(--paper)}
+      .brochure-mark span,.brochure-label{font:500 .72rem/1.3 Menlo,monospace;text-transform:uppercase;letter-spacing:.11em}
+      .brochure-mark span{color:#d5cfc4;text-align:right}
+      .brochure-hero-grid{display:grid;grid-template-columns:1fr .93fr;gap:18px;align-items:center}
+      .brochure-lead{font-size:clamp(1rem,1.8vw,1.4rem);line-height:1.55;max-width:38ch;color:var(--paper);margin:0}
+      .brochure-art{min-width:0;margin:0;align-self:center}
+      .brochure-art img{width:100%;height:auto;max-height:430px;object-fit:contain;display:block}
+      .brochure-bottom .brochure-wrap{padding-top:39px;padding-bottom:38px}
+      .brochure-proof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px;align-items:start;padding-bottom:26px;border-bottom:1px solid #ac9f91}
+      .brochure-number{display:block;color:#a42e25;font:650 clamp(2.8rem,6vw,4.7rem)/.95 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.06em;margin-bottom:8px}
+      .brochure-metric{display:block;font:600 1.08rem/1.2 "Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+      .brochure-date{font-size:.77rem;line-height:1.35;color:#675f56;margin:7px 0 0}
+      .brochure-proof p,.brochure-copy p{font-size:.99rem;line-height:1.5;margin:0 0 9px;color:#312d27}
+      .brochure-proof p:last-child,.brochure-copy p:last-child{margin-bottom:0}
+      .brochure-label{display:block;color:#a42e25;margin-bottom:8px}
+      .brochure-copy{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:27px 0;border-bottom:1px solid #ac9f91}
+      .cps-current-page .cps-brochure h2{font-family:Didot,"Bodoni MT",Georgia,serif;font-size:clamp(1.7rem,2.4vw,2.3rem);line-height:1.06;font-weight:400;color:var(--ink);text-transform:none;letter-spacing:-.025em;margin:0 0 11px;text-wrap:balance}
+      .brochure-footer{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:22px}
+      .brochure-footer div{min-width:0}
+      .brochure-footer strong{display:block;font-size:.95rem;margin-bottom:4px}
+      .brochure-footer p{font-size:.79rem;line-height:1.4;margin:0;color:#514b43}
+      .cps-brochure a{color:#a42e25;text-decoration:underline;text-underline-offset:3px}
+      .brochure-links{display:flex;flex-wrap:wrap;gap:10px 19px;font-size:.85rem;font-weight:650}
+      .brochure-links a{white-space:nowrap}
+      @media screen{.brochure-mark strong{display:none}.brochure-mark span{text-align:left}.brochure-mark{justify-content:flex-start}}
+      @media(max-width:720px){
+        .brochure-wrap{padding:32px 24px}
+        .brochure-mark{margin-bottom:24px}
+        .brochure-hero-grid{grid-template-columns:1fr;gap:18px}
+        .brochure-art img{max-height:340px}
+        .cps-current-page .cps-brochure .brochure-heading{font-size:clamp(2.65rem,9vw,4.4rem);max-width:15ch;margin-bottom:16px}
+        .brochure-bottom .brochure-wrap{padding:28px 24px}
+        .brochure-proof,.brochure-copy{grid-template-columns:1fr;gap:20px;padding:22px 0}
+        .brochure-proof{padding-top:0}
       }
-
-      .onepager-shell {
-        max-width: 1240px;
-        margin: 0 auto;
-        display: grid;
-        gap: 28px;
-      }
-
-      .onepager-hero {
-        display: grid;
-        grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.9fr);
-        gap: 24px;
-        align-items: stretch;
-      }
-
-      .onepager-panel {
-        position: relative;
-        border: 1px solid var(--border-color);
-        background:
-          linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(236, 236, 232, 0.92)),
-          radial-gradient(circle at top right, rgba(255, 77, 0, 0.08), transparent 32%);
-        overflow: hidden;
-      }
-
-      .onepager-panel::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background:
-          linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
-          linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px);
-        background-size: 28px 28px;
-        opacity: 0.18;
-        pointer-events: none;
-      }
-
-      .onepager-hero-copy,
-      .onepager-hero-facts,
-      .onepager-section,
-      .onepager-closing {
-        padding: 32px;
-      }
-
-      .onepager-kicker,
-      .onepager-stat-label,
-      .onepager-mini-kicker {
-        font-family: 'IBM Plex Mono', monospace;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-      }
-
-      .onepager-kicker,
-      .onepager-mini-kicker {
-        font-size: 0.72rem;
-        color: var(--accent-color);
-      }
-
-      .onepager-hero-copy h1 {
-        margin-top: 18px;
-        font-size: clamp(3rem, 8vw, 6.3rem);
-        line-height: 0.92;
-      }
-
-      .onepager-hero-copy p {
-        margin-top: 24px;
-        max-width: 54rem;
-        color: #45453f;
-        font-size: 1.08rem;
-        line-height: 1.78;
-      }
-
-      .onepager-highlight {
-        margin-top: 28px;
-        padding-top: 18px;
-        border-top: 1px solid var(--border-color);
-        color: #2e2d29;
-        font-size: 1.15rem;
-        line-height: 1.55;
-      }
-
-      .onepager-whitepaper-cta {
-        position: relative;
-        z-index: 1;
-        display: inline-flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 24px;
-        min-width: min(100%, 360px);
-        margin-top: 24px;
-        padding: 15px 18px;
-        border: 1px solid var(--accent-color);
-        background: var(--accent-color);
-        color: #fff;
-        font-family: 'IBM Plex Mono', monospace;
-        font-size: 0.76rem;
-        font-weight: 700;
-        letter-spacing: 0.05em;
-        text-decoration: none;
-        text-transform: uppercase;
-      }
-
-      .onepager-whitepaper-cta:hover,
-      .onepager-whitepaper-cta:focus-visible {
-        border-color: #1f1f1c;
-        background: #1f1f1c;
-        outline: none;
-      }
-
-      .onepager-hero-facts {
-        display: grid;
-        gap: 18px;
-        align-content: start;
-      }
-
-      .onepager-stat {
-        position: relative;
-        z-index: 1;
-        padding-bottom: 18px;
-        border-bottom: 1px solid var(--border-color);
-      }
-
-      .onepager-stat:last-child {
-        border-bottom: 0;
-        padding-bottom: 0;
-      }
-
-      .onepager-stat-label {
-        font-size: 0.66rem;
-        color: #7f7c76;
-      }
-
-      .onepager-stat strong {
-        display: block;
-        margin-top: 8px;
-        font-size: 1.35rem;
-        line-height: 1.2;
-        color: #1f1f1c;
-      }
-
-      .onepager-stat span {
-        display: block;
-        margin-top: 8px;
-        color: #55534d;
-        line-height: 1.6;
-      }
-
-      .onepager-grid {
-        display: grid;
-        grid-template-columns: repeat(12, minmax(0, 1fr));
-        gap: 24px;
-      }
-
-      .onepager-section {
-        position: relative;
-        min-height: 100%;
-      }
-
-      .onepager-section h2 {
-        margin-top: 16px;
-        font-size: clamp(1.8rem, 4vw, 3rem);
-        line-height: 1;
-      }
-
-      .onepager-section p {
-        position: relative;
-        z-index: 1;
-        margin-top: 18px;
-        color: #494842;
-        line-height: 1.78;
-      }
-
-      .span-5 { grid-column: span 5; }
-      .span-6 { grid-column: span 6; }
-      .span-7 { grid-column: span 7; }
-      .span-12 { grid-column: span 12; }
-
-      .onepager-list,
-      .onepager-compact-list {
-        margin-top: 20px;
-        display: grid;
-        gap: 12px;
-      }
-
-      .onepager-list li,
-      .onepager-compact-list li {
-        position: relative;
-        padding-left: 16px;
-        color: #484741;
-        line-height: 1.68;
-      }
-
-      .onepager-list li::before,
-      .onepager-compact-list li::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 0.7em;
-        width: 6px;
-        height: 6px;
-        background: var(--accent-color);
-      }
-
-      .onepager-flow {
-        margin-top: 24px;
-        display: grid;
-        gap: 14px;
-      }
-
-      .onepager-flow-step {
-        position: relative;
-        z-index: 1;
-        display: grid;
-        grid-template-columns: 56px 1fr;
-        gap: 12px 16px;
-        padding: 16px 18px;
-        border: 1px solid var(--border-color);
-        background: rgba(255, 255, 255, 0.52);
-      }
-
-      .onepager-flow-step strong {
-        font-size: 0.82rem;
-        color: var(--accent-color);
-      }
-
-      .onepager-flow-step h3 {
-        margin: 0;
-        font-size: 1.05rem;
-        line-height: 1.2;
-      }
-
-      .onepager-flow-step p {
-        margin-top: 8px;
-        font-size: 0.94rem;
-      }
-
-      .onepager-cards {
-        margin-top: 22px;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px;
-      }
-
-      .onepager-card {
-        position: relative;
-        z-index: 1;
-        min-height: 100%;
-        padding: 18px;
-        border: 1px solid var(--border-color);
-        background: rgba(255, 255, 255, 0.5);
-      }
-
-      .onepager-card h3 {
-        font-size: 1.05rem;
-        line-height: 1.2;
-      }
-
-      .onepager-card p {
-        margin-top: 10px;
-        font-size: 0.94rem;
-      }
-
-      .onepager-media {
-        margin-top: 24px;
-        position: relative;
-        z-index: 1;
-      }
-
-      .onepager-media img {
-        display: block;
-        width: 100%;
-        height: auto;
-        border: 1px solid var(--border-color);
-        background: #111;
-      }
-
-      .onepager-media figcaption {
-        margin-top: 10px;
-        font-size: 0.7rem;
-        color: #77756e;
-        text-transform: uppercase;
-        letter-spacing: 0.07em;
-      }
-
-      .onepager-quote {
-        margin-top: 22px;
-        padding: 20px 22px;
-        border-left: 2px solid var(--accent-color);
-        background: rgba(255, 255, 255, 0.46);
-        color: #2f2e2a;
-        font-size: 1.05rem;
-        line-height: 1.7;
-      }
-
-      .onepager-closing {
-        display: block;
-      }
-
-      .onepager-closing h2 {
-        margin-top: 14px;
-        font-size: clamp(2rem, 5vw, 3.2rem);
-        line-height: 1.02;
-      }
-
-      .onepager-closing p {
-        margin-top: 18px;
-        max-width: 48rem;
-        color: #4a4944;
-        line-height: 1.78;
-      }
-
-      @media (max-width: 1080px) {
-        .onepager-hero,
-        .onepager-cards {
-          grid-template-columns: 1fr;
-        }
-
-        .span-5,
-        .span-6,
-        .span-7 {
-          grid-column: span 12;
-        }
-
-      }
-
-      @media (max-width: 768px) {
-        .onepager-page {
-          padding: 88px 20px 72px;
-        }
-
-        .onepager-hero-copy,
-        .onepager-hero-facts,
-        .onepager-section,
-        .onepager-closing {
-          padding: 24px;
-        }
-
-        .onepager-flow-step {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      @media print {
-        .grid-overlay,
-        .site-footer,
-        .site-header,
-        .mobile-menu-toggle {
-          display: none !important;
-        }
-
-        body,
-        .main-container,
-        .onepager-page {
-          background: #fff !important;
-        }
-
-        .onepager-page {
-          padding: 0;
-        }
-
-        .onepager-shell,
-        .onepager-grid {
-          gap: 16px;
-        }
-
-        .onepager-panel::before {
-          opacity: 0.08;
-        }
-      }
-
-      .onepager-shell > section {padding:0;border-bottom:0;}
-      .onepager-section .onepager-mini-kicker { margin-bottom: 12px; }
-      .onepager-capabilities { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:22px; }
-      .onepager-capabilities h3 { font-size:1.15rem; margin-bottom:8px; }
-      .onepager-capabilities p { font-size:.95rem; line-height:1.5; }
-      .onepager-screenshot img { width:100%; height:auto; }
-      .onepager-screenshot figcaption { margin-top:10px; font-size:.78rem; color:#55554f; }
-      .onepager-grid .onepager-section { padding:24px; }
-      .onepager-grid .onepager-section h2 { font-size:clamp(1.6rem,2.7vw,2.2rem); }
-      .onepager-closing p a:not(.onepager-whitepaper-cta), .onepager-section p a { color:var(--accent-color); text-decoration:underline; }
-      .onepager-closing .onepager-whitepaper-cta { margin-right:12px; }
-      @media(max-width:768px) { .onepager-capabilities {grid-template-columns:1fr; gap:20px;} }
-      @media print {
-        @page { size:A4; margin:9mm; }
-        .site-header,.site-footer,.cookie-banner,.hero-graph-bg {display:none!important}
-        .main-container {width:100%;max-width:none;box-shadow:none;border:0}
-        .onepager-page {padding:0!important}.onepager-shell,.onepager-grid {gap:8px}
-        .onepager-hero {grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:8px}
-        .span-7{grid-column:span 7}.span-5{grid-column:span 5}
-        .onepager-panel { break-inside:avoid; }
-        .onepager-hero-copy,.onepager-hero-facts,.onepager-grid .onepager-section,.onepager-closing {padding:12px}
-        .onepager-hero h1{font-size:30px}.onepager-highlight strong{font-size:14px;line-height:1.3;display:inline-block;margin-bottom:3px}
-        .onepager-panel p,.onepager-stat span,.onepager-section p,.onepager-closing p {font-size:10px;line-height:1.4;margin-top:8px}
-        .onepager-stat{padding:10px 0}
-        .onepager-stat strong{font-size:14px}
-        .onepager-capabilities{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-        .onepager-capabilities h3{font-size:13px}
-        .onepager-grid .onepager-section h2,.onepager-closing h2{font-size:18px}
-        .onepager-whitepaper-cta {padding:6px 10px;font-size:10px}
+      @media print{
+        @page{size:A4;margin:0}
+        *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+        .site-header,.site-footer,.cookie-banner,.grid-overlay,.mobile-menu-toggle{display:none!important}
+        html,body,.main-container{margin:0!important;padding:0!important;width:100%!important;max-width:none!important;border:0!important;background:#f1ecd9!important;box-shadow:none!important}
+        .cps-brochure{width:210mm!important;min-height:295mm!important;margin:0!important;padding:0!important;display:flex;flex-direction:column}
+        .brochure-wrap{padding:10mm 13mm;width:100%;max-width:none}
+        .brochure-mark{margin-bottom:7mm}.brochure-mark strong{font-size:23pt}.brochure-mark span,.brochure-label{font-size:8pt}
+        .brochure-hero-grid{grid-template-columns:1.04fr .96fr;gap:3mm}
+        .cps-current-page .cps-brochure .brochure-heading{font-size:36pt;max-width:13ch;line-height:.98;margin-bottom:5mm}
+        .brochure-lead{font-size:12pt;line-height:1.36;max-width:none}
+        .brochure-art img{max-height:91mm}
+        .brochure-bottom{display:flex;flex:1}.brochure-bottom .brochure-wrap{padding:10mm 13mm 11mm;display:flex;flex:1;flex-direction:column}
+        .brochure-proof{grid-template-columns:.75fr 1.25fr;gap:6mm;padding-bottom:8mm}
+        .brochure-number{font-size:39pt}.brochure-metric{font-size:11pt}.brochure-date{font-size:8.5pt}
+        .brochure-proof p,.brochure-copy p{font-size:11pt;line-height:1.46;margin-bottom:2.5mm}
+        .brochure-copy{grid-template-columns:1fr 1fr;gap:7mm;padding:8mm 0}
+        .cps-current-page .cps-brochure h2{font-size:17pt;margin-bottom:2.4mm}
+        .brochure-footer{padding-top:5mm;gap:2mm;margin-top:auto}.brochure-footer strong{font-size:10pt}.brochure-footer p,.brochure-links{font-size:8pt}.brochure-links{gap:4mm}.brochure-download{display:none!important}
       }
     </style>
   </head>
@@ -458,44 +118,35 @@
 
     <div class="main-container">
       <header class="site-header"><div class="header-inner"><div class="logo"><a href="./">CPS</a></div><nav class="site-nav"><a href="./" class="nav-link">Home</a><a href="how-does-it-work.html" class="nav-link">How It Works</a><a href="use-cases.html" class="nav-link">Use Cases</a><a href="contact.html" class="nav-link">Contact</a></nav><div class="header-actions"><button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button></div></div></header>
-      <main class="onepager-page">
-        <div class="onepager-shell">
-          <section class="onepager-hero">
-            <article class="onepager-panel onepager-hero-copy">
-              <p class="onepager-kicker">Product overview / December 2026</p>
-              <h1>AI can talk. Can it sustain a world?</h1>
-              <p>CPS is a simulation and narrative engine for autonomous characters in games and interactive experiences. It keeps what happens in the world distinct from what characters know, so their own decisions can shape what happens next.</p>
-              <p class="onepager-highlight"><strong>1,600 locally selected decisions.</strong><br>Seven residents, one hour, recorded development benchmark.</p>
-            </article>
-            <aside class="onepager-panel onepager-hero-facts">
-              <div class="onepager-stat"><p class="onepager-stat-label">Engine</p><strong>CPS4</strong><span>Independent working simulation in active development.</span></div>
-              <div class="onepager-stat"><p class="onepager-stat-label">Workspace</p><strong>CPS Studio</strong><span>Inspect character histories, events and their causal connections in 3D or 2D.</span></div>
-              <div class="onepager-stat"><p class="onepager-stat-label">First case study</p><strong>Lelit Distrikt</strong><span>Free-form narrative game with an existing Unreal Engine integration.</span></div>
-            </aside>
-          </section>
-          <section class="onepager-grid">
-            <article class="onepager-panel onepager-section span-12">
-              <p class="onepager-mini-kicker">Core capabilities</p>
-              <div class="onepager-capabilities"><div><h3>Individual perspectives</h3><p>Identity, personal knowledge, witnesses, reports and acknowledgments.</p></div><div><h3>Autonomous decisions</h3><p>Ordinary choices made locally; language models contribute interpretation and expression.</p></div><div><h3>Inspectable continuity</h3><p>Causal ledger, replay, recorded intentions and outcomes.</p></div></div>
-            </article>
-            <article class="onepager-panel onepager-section span-7">
-              <figure class="onepager-screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="Actual CPS4 Studio Story progression view showing the map, conversations and recorded commitment" width="1600" height="943" loading="lazy"><figcaption>Saved CPS4 Studio simulation, 23 December 2026. Not Unreal gameplay.</figcaption></figure>
-            </article>
-            <article class="onepager-panel onepager-section span-5">
-              <p class="onepager-mini-kicker">Recorded evidence</p>
-              <h2>A world that remembers.</h2>
-              <p>In the one-hour Cobra benchmark on 26 December, a missing-animal warning spread and its correction later reached two residents with attribution.</p>
-              <p>Local choices required no individual model judgment call; 229 separate model attempts were recorded. All 13 mechanical checks passed, while repetition and follow-through remained open. <a href="https://contextpropagationsystem.com/how-does-it-work.html#cobra-benchmark">Explore the benchmark.</a></p>
-            </article>
-            <article class="onepager-panel onepager-closing span-12">
-              <p class="onepager-mini-kicker">Evaluation, licensing and development</p>
-              <h2>Build the next world.</h2>
-              <p>Next: dependable long-running simulation, predictable operating cost and richer embodied interaction. Open to focused studio evaluations, research partnerships and funding.</p>
-              <p>Wojciech Hupert · Shape Seeds · <a href="mailto:whupert@gmail.com">whupert@gmail.com</a> · <a href="https://contextpropagationsystem.com/">contextpropagationsystem.com</a></p>
-              <p><a href="contact.html" class="onepager-whitepaper-cta">Discuss an evaluation <span aria-hidden="true">→</span></a> <a href="whitepaper.html">Technical paper</a> · <a href="CPS_OnePager_December_2026.pdf" download>PDF</a></p>
-            </article>
-          </section>
-        </div>
+      <main class="cps-brochure">
+        <section class="brochure-top" aria-label="CPS product overview">
+          <div class="brochure-wrap">
+            <div class="brochure-mark"><strong>CPS</strong><span>Simulation engine<br>Product overview · December 2026</span></div>
+            <div class="brochure-hero-grid">
+              <div>
+                <h1 class="brochure-heading">AI can talk. Can it sustain a world?</h1>
+                <p class="brochure-lead">A simulation engine for autonomous characters. Give them a past, let them make their own decisions, and keep track of what actually happens.</p>
+              </div>
+              <figure class="brochure-art"><img src="cps-brochure-world.svg" alt="An abstract red print of three residents on interconnected architectural planes, a metaphor for a shared world with individual perspectives." width="720" height="580"></figure>
+            </div>
+          </div>
+        </section>
+        <section class="brochure-bottom" aria-label="Product evidence and next step">
+          <div class="brochure-wrap">
+            <div class="brochure-proof">
+              <div><span class="brochure-label">Cobra · 26 Dec 2026</span><strong class="brochure-number">1,600</strong><span class="brochure-metric">locally selected decisions</span><p class="brochure-date">Seven residents · one simulated hour</p></div>
+              <div><p>Local decisions used no individual language-model judgment call. A warning and its correction travelled through the town, reaching two residents with attribution.</p><p>229 separate model attempts; 13/13 mechanical checks passed. Repetition and follow-through remain open. <a href="how-does-it-work.html#cobra-benchmark">Read the benchmark.</a></p></div>
+            </div>
+            <div class="brochure-copy">
+              <div><span class="brochure-label">The product</span><h2>One world. Individual histories.</h2><p>Characters hold different knowledge, choose ordinary actions locally and can influence one another. CPS Studio lets creators inspect intentions, events and consequences instead of relying on generated dialogue alone.</p></div>
+              <div><span class="brochure-label">The opportunity</span><h2>Build worlds that continue.</h2><p>For studios and interactive experiences, with an existing Unreal Engine integration in Lelit Distrikt. Next: dependable long-running simulation, predictable operating cost and richer embodied interaction.</p></div>
+            </div>
+            <div class="brochure-footer">
+              <div><strong>Wojciech Hupert · Shape Seeds</strong><p>Independent development · evaluation, licensing, research partnerships and funding</p><p><a href="mailto:whupert@gmail.com">whupert@gmail.com</a> · <a href="https://contextpropagationsystem.com/">contextpropagationsystem.com</a></p></div>
+              <nav class="brochure-links" aria-label="CPS resources"><a href="contact.html">Discuss an evaluation</a><a href="whitepaper.html">Technical paper</a><a class="brochure-download" href="CPS_OnePager_December_2026.pdf" download>Download PDF ↓</a></nav>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer class="site-footer cps-home-footer">

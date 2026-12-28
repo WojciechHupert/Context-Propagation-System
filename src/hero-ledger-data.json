@@ -35,7 +35,8 @@
       "overheard": [
         4
       ],
-      "player": false
+      "player": false,
+      "privateThoughtRetained": true
     },
     {
       "seconds": 1375,
@@ -66,7 +67,8 @@
         5,
         2
       ],
-      "player": false
+      "player": false,
+      "privateThoughtRetained": true
     },
     {
       "seconds": 1486,

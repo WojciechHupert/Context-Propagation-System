@@ -10,10 +10,11 @@ import data from './hero-ledger-data.json';
 // Preserve its visual grammar here: square symbols, restrained colour states,
 // curved directional communication links and gentle pulses. This is a reduced,
 // read-only excerpt of recorded events; no live CPS process or authored story.
-const PALETTE = {background:'#121211', speech:'#3a9a6c', report:'#d08134', ear:'#4a8cc2', rule:'#2e2e2b', ink:'#e6e4de'};
+const PALETTE = {background:'#121211', speech:'#3a9a6c', report:'#d08134', ear:'#4a8cc2', brain:'#8a73b8', rule:'#2e2e2b', ink:'#e6e4de'};
 const SYMBOLS = {
   mouth:'M2 12 Q6 5 10 8 Q12 10 14 8 Q18 5 22 12 Q17 19 12 19 Q7 19 2 12 Z M2 12 Q8 14 12 12 Q16 10 22 12',
   ear:'M6 9 A7 7 0 0 1 20 9 C20 15 15 15 13 19 C11 23 7 21 7 18 M10 10 A3 3 0 0 1 16 10 C16 13 12 13 11 16',
+  brain:'M12 5 C10 2 6 3 6 6 C3 6 2 9 4 11 C2 14 4 17 7 17 C7 20 10 21 12 18 C14 21 17 20 17 17 C20 17 22 14 20 11 C22 9 20 6 18 6 C18 3 14 2 12 5 Z M12 5 V18 M6 6 C9 6 9 8 8 10 M4 11 C7 10 9 12 8 15 M7 17 C10 17 10 15 10 14 M18 6 C15 6 15 8 16 10 M20 11 C17 10 15 12 16 15 M17 17 C14 17 14 15 14 14',
   decision:'M5 12 L10 17 L20 6',
   eye:'M2 12 Q6 5 12 5 Q18 5 22 12 Q18 19 12 19 Q6 19 2 12 Z M15 12 A3 3 0 1 1 9 12 A3 3 0 1 1 15 12',
 };
@@ -69,10 +70,10 @@ export function makeHeroLedger(host) {
     mid.z+=kind==='overheard'?2.1:-1.6;
     if(Math.abs(from.y-to.y)<.2)mid.y+=.8;
     const curve=new QuadraticBezierCurve3(from,mid,to), dash=kind==='overheard';
-    const color=dash?PALETTE.ear:'#b0aea7';
+    const color=dash?PALETTE.ear:kind==='private-thought'?PALETTE.brain:'#b0aea7';
     const mat=keep(dash?new LineDashedMaterial({color,dashSize:.28,gapSize:.2,transparent:true,opacity:.63,depthWrite:false}):new LineBasicMaterial({color,transparent:true,opacity:.58,depthWrite:false}));
     const line=new Line(keep(new BufferGeometry().setFromPoints(curve.getPoints(32))),mat);if(dash)line.computeLineDistances();group.add(line);
-    const bead=new Mesh(pointGeo,keep(new MeshBasicMaterial({color:dash?PALETTE.ear:kind==='consequence'?PALETTE.report:PALETTE.speech})));group.add(bead);
+    const bead=new Mesh(pointGeo,keep(new MeshBasicMaterial({color:dash?PALETTE.ear:kind==='private-thought'?PALETTE.brain:kind==='consequence'?PALETTE.report:PALETTE.speech})));group.add(bead);
     pulses.push({curve,bead,speed:dash?.11:.16,phase:(pulses.length*.371)%1});
   };
   let reportSource=null;
@@ -84,6 +85,11 @@ export function makeHeroLedger(host) {
     node(from,'mouth',color,true);node(to,'mouth',PALETTE.speech);
     speechPositions.set(event.seconds,from);
     edge(from,to,'addressed');
+    if(event.privateThoughtRetained){
+      // Same accepted reply record contains this owner-private thought disposition.
+      const thought=new Vector3(x(i)-1.65,y(event.speaker)+4.8,Z.consequences-1.6);
+      node(thought,'brain',PALETTE.brain,true);edge(thought,from,'private-thought');
+    }
     for(let j=0;j<event.overheard.length;j++){const h=new Vector3(x(i)+.4+j*.27,y(event.overheard[j]),Z.overheard);node(h,'ear',PALETTE.ear,true);edge(from,h,'overheard');}
     if(event.seconds===data.settlement.sourceSeconds)reportSource=from;
   });

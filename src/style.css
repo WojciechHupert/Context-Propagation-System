@@ -5142,3 +5142,25 @@ body:has(.cps-home-clean) .site-header { background:#171717 !important; backdrop
 .cps-home-clean #lightbox .modal-content { object-fit:contain; }
 .cps-home-clean .lightbox-original { display:block; width:max-content; max-width:100%; margin:0 auto; color:var(--text-color); text-decoration:underline; text-underline-offset:3px; }
 .cps-home-clean #lightbox { overflow-y:auto; }
+
+/* Proof of work, December 2026. */
+.cps-proof-highlight { background:#eeeae2; color:#211f1a; border-bottom:1px solid #d6cec1; }
+.cps-proof-kicker { display:block; font:600 .76rem/1.35 "IBM Plex Mono",monospace; text-transform:uppercase; letter-spacing:.09em; color:#a42e25; margin-bottom:13px; }
+.cps-proof-highlight h2 { max-width:32ch; }
+.cps-proof-intro { max-width:68ch; color:#403b33; font-size:1.13rem; line-height:1.65; }
+.cps-proof-stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-top:1px solid #bfb6a8; border-bottom:1px solid #bfb6a8; margin:28px 0 19px; }
+.cps-proof-stats > div { min-width:0; padding:22px 12px 22px 0; display:flex; flex-direction:column; gap:5px; }
+.cps-proof-stats strong { font-size:clamp(2rem,4vw,3.8rem); line-height:1; font-weight:650; color:#8c2922; letter-spacing:-.05em; font-variant-numeric:tabular-nums; }
+.cps-proof-stats span { font-size:.85rem; line-height:1.35; color:#4b453b; }
+.cps-proof-detail { font-size:.95rem; line-height:1.6; max-width:76ch; color:#4b453b; margin:0 0 18px; }
+.cps-proof-link { color:#822721; font-weight:650; text-decoration:underline; text-underline-offset:4px; display:inline-block; margin-right:22px; margin-bottom:8px; }
+.latest-proof-stats { margin:20px 0; }
+.latest-proof-stats strong { font-size:clamp(1.7rem,3vw,2.7rem); }
+.latest-proof-stats > div:nth-child(n+5) { border-top:1px solid #d4cdc2; }
+.proof-capabilities { max-width:none!important; padding:28px 0; scroll-margin-top:100px; }
+.proof-capability-list { list-style:none; margin:22px 0; padding:0!important; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); border-top:1px solid #c6c1b8; gap:0 24px; }
+.proof-capability-list li { padding:18px 0; border-bottom:1px solid #c6c1b8; min-width:0; }
+.proof-cap-status { display:block; color:#963128; font:.74rem/1.5 "IBM Plex Mono",monospace; letter-spacing:.02em; text-transform:uppercase; }
+.proof-capability-list h4 { font-size:1.08rem; line-height:1.3; margin:6px 0; text-transform:none; letter-spacing:0; }
+.proof-capability-list p { font-size:.94rem; line-height:1.5; margin:0!important; }
+@media (max-width:620px) { .cps-proof-stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .cps-proof-stats > div:nth-child(n+3) { border-top:1px solid #d4cdc2; } .cps-proof-stats > div { padding:17px 8px 17px 0; } .proof-capability-list { grid-template-columns:1fr; } .cps-proof-link { margin:0 20px 10px 0; } }

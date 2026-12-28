@@ -23,10 +23,9 @@ const y=lane=>7.5-lane*3.0;
 
 export function makeHeroLedger(host) {
   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-  const button=host.parentElement.querySelector('[data-ledger-pause]');
   let renderer;
   try { renderer=new WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'}); }
-  catch { if(button)button.hidden=true;return; }
+  catch { return; }
   renderer.setClearColor(0x121211,0);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.6));
   renderer.domElement.setAttribute('aria-hidden','true');
@@ -113,15 +112,19 @@ export function makeHeroLedger(host) {
   const ro=new ResizeObserver(resize);ro.observe(host);resize();
   function loop(now){if(now-last>32){draw(now);last=now;}if(visible&&!paused&&!document.hidden)frame=requestAnimationFrame(loop);else frame=0;}
   function sync(){
-    if(button){button.hidden=false;button.textContent=paused?'Play animation':'Pause animation';button.setAttribute('aria-pressed',String(paused));}
+    host.setAttribute('aria-label', paused ? 'Play Ledger animation' : 'Pause Ledger animation');host.setAttribute('aria-pressed',String(paused));
     if(visible&&!paused&&!document.hidden&&!frame)frame=requestAnimationFrame(loop);
     if((paused||!visible||document.hidden)&&frame){cancelAnimationFrame(frame);frame=0;}
     if(paused)draw(performance.now(),true);
   }
   const io=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();});io.observe(host);
-  button?.addEventListener('click',()=>{paused=!paused;sync();});
+  // The graphic itself remains an accessible pause/play control without visual chrome.
+  host.setAttribute('role','button');host.tabIndex=0;
+  const toggleMotion=()=>{paused=!paused;sync();};
+  host.addEventListener('click',toggleMotion);
+  host.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleMotion();}});
   reduced.addEventListener('change',()=>{paused=reduced.matches;sync();});
   document.addEventListener('visibilitychange',sync);
-  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();paused=true;sync();host.classList.remove('has-ledger-canvas');button.hidden=true;});
+  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();paused=true;sync();host.classList.remove('has-ledger-canvas');host.removeAttribute('role');host.removeAttribute('tabindex');host.removeAttribute('aria-pressed');host.removeAttribute('aria-label');});
   host.classList.add('has-ledger-canvas');sync();
 }

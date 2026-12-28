@@ -111,6 +111,61 @@
         .cps-current-page .cps-brochure h2{font-size:17pt;margin-bottom:2.4mm}
         .brochure-footer{padding-top:5mm;gap:2mm;margin-top:auto}.brochure-footer strong{font-size:10pt}.brochure-footer p,.brochure-links{font-size:8pt}.brochure-links{gap:4mm}.brochure-download{display:none!important}
       }
+
+
+      /* Editorial one-page benchmark brief. */
+      .cps-current-page .cps-brochure .brochure-heading{font-size:clamp(2.5rem,5.3vw,4.7rem);max-width:16ch}
+      .brochure-hero-grid{grid-template-columns:1fr 1fr;gap:22px}
+      .brochure-art{position:relative}
+      .brochure-art img{width:100%;height:auto;max-height:none;object-fit:contain}
+      .brochure-art figcaption{font:.72rem/1.35 Menlo,monospace;text-align:right;color:#b9b5aa;margin-top:8px}
+      .brochure-benchmark{padding-bottom:24px;border-bottom:1px solid #ac9f91}
+      .cps-current-page .cps-brochure .brochure-evidence-heading{max-width:none}
+      .brochure-intro{font-size:1.04rem;line-height:1.55;max-width:77ch;margin:0 0 15px}
+      .brochure-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ac9f91;border-bottom:1px solid #ac9f91;margin:19px 0 12px}
+      .brochure-stats div{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:17px 9px 16px 0;min-width:0}
+      .brochure-stats strong{font:650 clamp(2.1rem,4vw,3.8rem)/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.05em;color:#a42e25;font-variant-numeric:tabular-nums}
+      .brochure-stats span{font-size:.84rem;line-height:1.28;color:#514b43}
+      .brochure-detail{font-size:.83rem;line-height:1.5;color:#514b43;margin:0}
+      .brochure-evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:24px 0 21px;border-bottom:1px solid #ac9f91}
+      .brochure-evidence-grid>div{min-width:0}
+      .brochure-trace,.brochure-capabilities{padding:0;margin:0;list-style:none}
+      .brochure-trace li{display:grid;grid-template-columns:55px 1fr;gap:9px;align-items:start;padding:7px 0;border-bottom:1px solid #d6cdb9;font-size:.95rem;line-height:1.4}
+      .brochure-trace time{color:#a42e25;font:600 .79rem/1.4 Menlo,monospace;white-space:nowrap}
+      .brochure-capabilities li{font-size:.95rem;line-height:1.5;margin:0 0 10px}
+      .brochure-note{font-size:.8rem;line-height:1.4;color:#514b43;margin:12px 0 0}
+      .brochure-proof-link{display:inline-block;font-size:.91rem;font-weight:650;margin-top:10px}
+      @media(max-width:720px){
+        .brochure-hero-grid,.brochure-evidence-grid{grid-template-columns:1fr;gap:18px}
+        .brochure-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+        .brochure-stats div:nth-child(n+3){border-top:1px solid #ac9f91}
+        .brochure-evidence-grid{padding:22px 0}
+      }
+      @media print {
+        .cps-brochure{min-height:295mm!important}
+        .brochure-wrap{padding:8mm 13mm 7mm}
+        .brochure-mark{margin-bottom:5mm}
+        .brochure-hero-grid{grid-template-columns:1.05fr .95fr;gap:4mm}
+        .cps-current-page .cps-brochure .brochure-heading{font-size:29pt;line-height:1.02;max-width:17ch;margin-bottom:3mm}
+        .brochure-lead{font-size:11.2pt;line-height:1.34}
+        .brochure-art img{max-height:68mm}.brochure-art figcaption{font-size:7pt;margin-top:2mm}
+        .brochure-bottom .brochure-wrap{padding:7mm 13mm 8mm}
+        .brochure-benchmark{padding-bottom:4mm}
+        .cps-current-page .cps-brochure .brochure-evidence-heading{font-size:23pt;margin-bottom:2mm;max-width:none}
+        .brochure-intro{font-size:10.8pt;line-height:1.33;margin-bottom:2.5mm}
+        .brochure-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:3mm 0 2mm}
+        .brochure-stats div{padding:3mm 1mm 3mm 0;gap:1.2mm;border-top:0!important}
+        .brochure-stats strong{font-size:27pt}.brochure-stats span{font-size:8.5pt;line-height:1.22}
+        .brochure-detail{font-size:8.8pt;line-height:1.35}
+        .brochure-evidence-grid{grid-template-columns:1fr 1fr;gap:6mm;padding:4.5mm 0}
+        .cps-current-page .cps-brochure .brochure-evidence-grid h2{font-size:17pt;margin-bottom:2mm}
+        .brochure-trace li{grid-template-columns:13mm 1fr;gap:2mm;padding:1.45mm 0;font-size:9.8pt;line-height:1.28}
+        .brochure-trace time{font-size:8.2pt}
+        .brochure-capabilities li{font-size:10.1pt;line-height:1.34;margin-bottom:2.4mm}
+        .brochure-note{font-size:8.4pt;line-height:1.3;margin-top:2mm}
+        .brochure-proof-link{font-size:9pt;margin-top:2mm}
+        .brochure-footer{padding-top:4mm}
+      }
     </style>
   </head>
   <body class="cps-current-page">
@@ -121,29 +176,58 @@
       <main class="cps-brochure">
         <section class="brochure-top" aria-label="CPS product overview">
           <div class="brochure-wrap">
-            <div class="brochure-mark"><strong>CPS</strong><span>Simulation engine<br>Product overview · December 2026</span></div>
+            <div class="brochure-mark"><strong>CPS</strong><span>Context Propagation System<br>Product overview · December 2026</span></div>
             <div class="brochure-hero-grid">
               <div>
                 <h1 class="brochure-heading">Give characters a past, not a predetermined future.</h1>
                 <p class="brochure-lead">CPS is a simulation engine <strong>for autonomous characters in games and interactive experiences</strong>. Create a world and its inhabitants, then let their memories, motivations and choices shape the story.</p>
               </div>
-              <figure class="brochure-art"><img src="cps-brochure-world.svg" alt="An abstract red print of three residents on interconnected architectural planes, a metaphor for a shared world with individual perspectives." width="720" height="580"></figure>
+              <figure class="brochure-art"><img src="hero-ledger-fallback.svg" alt="Selected recorded communication, private thought and overhearing events in the CPS Cause-and-Effect Ledger." width="1000" height="590"><figcaption>Cause-and-Effect Ledger · recorded benchmark excerpt</figcaption></figure>
             </div>
           </div>
         </section>
-        <section class="brochure-bottom" aria-label="Product evidence and next step">
+        <section class="brochure-bottom" aria-label="Benchmark results">
           <div class="brochure-wrap">
-            <div class="brochure-proof">
-              <div><span class="brochure-label">Simulation test · 27–28 Dec 2026</span><h2 class="brochure-evidence-heading">A story evolves.</h2><p>Characters living in an enclosed world discover an artifact that suggests another world exists beyond their own. Their discovery sets a new story in motion.</p></div>
-              <div><p>New, conflicting evidence was introduced; residents inspected it and the engine recorded investigative intentions. The engine records these developments separately from completed actions. <a href="how-does-it-work.html#developing-story">Follow the sequence.</a></p><p>In the latest one-hour benchmark, seven residents made 3,415 local choices and recorded 13 private reflections. Twelve of 13 system checks passed, including every critical check; sustained reflection remains an evaluation target. <a href="how-does-it-work.html#cobra-benchmark">Read the benchmark.</a></p></div>
+            <div class="brochure-benchmark">
+              <span class="brochure-label">Proof of work / 28 December 2026</span>
+              <h2 class="brochure-evidence-heading">One hour inside a simulated society.</h2>
+              <p class="brochure-intro">Seven residents continued their daily lives while a player spoke to them about a missing snake. The engine recorded a correction to one resident’s understanding, his response and the change in later conversations.</p>
+              <div class="brochure-stats" aria-label="Recorded benchmark results">
+                <div><strong>60</strong><span>simulated minutes</span></div>
+                <div><strong>3,415</strong><span>engine-selected choices</span></div>
+                <div><strong>145</strong><span>accepted dialogue turns</span></div>
+                <div><strong>12/13</strong><span>system checks passed</span></div>
+              </div>
+              <p class="brochure-detail">54 encounters · 13 private reflections across 7 residents · 42 retained private reply thoughts. Routine choices include 2,450 waits. All critical checks passed; sustained reflection coverage remains a validation target.</p>
             </div>
-            <div class="brochure-copy">
-              <div><span class="brochure-label">The product</span><h2>One world. Individual histories.</h2><p>Creators define who characters are and guide the narrative. Characters have distinct memories and motivations, and can retain private thoughts.</p><p>Knowledge spreads through encounters. Characters can hold different accounts of an event. CPS separates what they say and intend from actual changes in the world.</p><p>CPS Studio lets creators inspect individual knowledge, trace causes and consequences and revisit recorded events.</p></div>
-              <div><span class="brochure-label">The opportunity</span><h2>Build worlds that continue.</h2><p>Game studios can define the rules of their world without scripting every encounter. The engine handles routine choices itself, while language models contribute more complex interpretation and dialogue.</p><p>Lelit Distrikt is a game prototype built with CPS and Unreal Engine. Its characters walk, sit and speak, and players can make requests and influence events.</p><p>Next steps include testing how one changed report affects two comparable runs, measuring operating costs and extending reliable interactions. CPS is being developed for licensing, with further evaluation directions in companion AI, training and social research.</p></div>
+            <div class="brochure-evidence-grid">
+              <div>
+                <span class="brochure-label">A recorded chain of events</span>
+                <h2>One report changes a belief.</h2>
+                <ol class="brochure-trace">
+                  <li><time>05:00</time><span>A player asks a resident about the missing snake.</span></li>
+                  <li><time>20:42</time><span>The player reports the snake has been found.</span></li>
+                  <li><time>20:43</time><span>The resident’s concern settles, linked to the report.</span></li>
+                  <li><time>22:55</time><span>The resident acknowledges the change.</span></li>
+                  <li><time>48:06<br>53:21</time><span>The resident describes the snake as found in later conversations.</span></li>
+                </ol>
+                <p class="brochure-note">Elapsed simulation time · recorded testimony and change of personal understanding.</p>
+              </div>
+              <div>
+                <span class="brochure-label">What this demonstrates</span>
+                <h2>One world. Individual histories.</h2>
+                <ul class="brochure-capabilities">
+                  <li><strong>Independent decisions.</strong> Residents select actions and routines within the world’s rules.</li>
+                  <li><strong>Personal knowledge.</strong> Characters retain individual memories, update beliefs and record private thoughts alongside dialogue.</li>
+                  <li><strong>Traceable consequences.</strong> Studio links accepted information, decisions and recorded outcomes for inspection.</li>
+                </ul>
+                <p class="brochure-note">Next: validate practical follow-through, matched interventions and operating costs.</p>
+                <a class="brochure-proof-link" href="https://contextpropagationsystem.com/how-does-it-work.html#proof-capabilities">Explore the 17-capability proof →</a>
+              </div>
             </div>
             <div class="brochure-footer">
               <div><strong>Wojciech Hupert · Shape Seeds</strong><p>Independent development · evaluation, licensing, research partnerships and funding</p><p><a href="mailto:whupert@gmail.com">whupert@gmail.com</a> · <a href="https://contextpropagationsystem.com/">contextpropagationsystem.com</a></p></div>
-              <nav class="brochure-links" aria-label="CPS resources"><a href="contact.html">Discuss an evaluation</a><a href="whitepaper.html">Technical paper</a><a class="brochure-download" href="CPS_OnePager_December_2026.pdf" download>Download PDF ↓</a></nav>
+              <nav class="brochure-links" aria-label="CPS resources"><a href="https://contextpropagationsystem.com/how-does-it-work.html#cobra-benchmark">Full benchmark</a><a href="whitepaper.html">Technical paper</a><a class="brochure-download" href="CPS_OnePager_December_2026.pdf" download>Download PDF ↓</a></nav>
             </div>
           </div>
         </section>

@@ -56,7 +56,11 @@
       </header>
 
       <main class="cps-home-clean">
-        <section class="cps-opening">
+        <section class="cps-opening cps-ledger-hero">
+          <div class="cps-hero-ledger" aria-label="Animated 3D visualization of selected recorded ledger events">
+            <div class="cps-ledger-visual" id="cps-hero-ledger"><img class="cps-ledger-fallback" src="hero-ledger-fallback.svg" alt="Selected CPS benchmark conversations and their recorded audiences, arranged along time and individual perspectives." width="1000" height="590" decoding="async"></div>
+            <div class="cps-ledger-caption"><span class="cps-ledger-caption-title">CPS · Cause-and-Effect Ledger</span><span class="cps-ledger-caption-sub">Selected recorded events · 28 Dec 2026</span><div class="cps-ledger-legend"><span><i class="legend-speech"></i> Speech</span><span><i class="legend-overhear"></i> Overheard</span><span><i class="legend-report"></i> Player report</span></div><button type="button" data-ledger-pause hidden>Pause animation</button></div>
+          </div>
           <div class="cps-opening-inner">
             <div class="cps-opening-copy">
               <h1>Give characters a past, not a predetermined future.</h1>
@@ -70,10 +74,7 @@
                 <a class="cps-plain-link" href="contact.html">Discuss an evaluation <span aria-hidden="true">→</span></a>
               </div>
             </div>
-            <figure id="studio" class="cps-opening-studio">
-              <a href="screenshots/cps4-story-dec2026.webp" class="cps-interface-slide" target="_blank" rel="noopener" data-full="screenshots/cps4-story-dec2026.webp" aria-label="Enlarge CPS Studio screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="CPS Studio: district map, conversation and a recorded commitment" width="1600" height="943" decoding="async" fetchpriority="high"></a>
-              <figcaption><strong>CPS Studio</strong><span>Development simulation, 23 December 2026 · Select to enlarge</span></figcaption>
-            </figure>
+
           </div>
         </section>
 
@@ -133,9 +134,13 @@
 
         <section id="faq" class="cps-invitation">
           <div class="cps-content">
-            <h2>AI can talk. Can it sustain a world?</h2>
+            <span class="cps-proof-kicker">AI can talk. Can it sustain a world?</span><h2>Build the next world with CPS.</h2>
             <p>CPS is being developed independently at Shape Seeds for game studios and creators of multi-character experiences. The next experiments will compare how one changed piece of information influences two otherwise comparable runs, and measure how much work the engine and language models perform over time. Longer reliable simulations and richer interaction with the game environment remain development priorities.</p>
             <p>I welcome conversations about evaluating the engine with game studios, licensing, research partnerships and funding the next stage of development.</p>
+            <figure id="studio" class="cps-opening-studio cps-studio-invitation">
+              <a href="screenshots/cps4-story-dec2026.webp" class="cps-interface-slide" target="_blank" rel="noopener" data-full="screenshots/cps4-story-dec2026.webp" aria-label="Enlarge CPS Studio screenshot"><img src="screenshots/cps4-story-dec2026.webp" alt="CPS Studio: district map, conversation and a recorded commitment" width="1600" height="943" decoding="async" fetchpriority="high"></a>
+              <figcaption><strong>CPS Studio</strong><span>Development simulation, 23 December 2026 · Select to enlarge</span></figcaption>
+            </figure>
             <a class="cta-button" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
             <div class="cps-resource-links">
               <a href="use-cases.html">Applications <span aria-hidden="true">→</span></a>
@@ -156,6 +161,6 @@
         </div>
       </footer>
     </div>
-    <script type="module" src="src/navigation.js"></script><script type="module" src="src/main.js"></script>
+    <script type="module" src="src/navigation.js"></script><script type="module" src="src/main.js"></script><script type="module" src="src/hero-ledger-entry.js"></script>
   </body>
 </html>
